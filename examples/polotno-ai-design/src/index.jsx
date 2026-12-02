@@ -27,6 +27,26 @@ const store = createStore({
 });
 store.addPage();
 
+// Paid calls carry a short-lived token. Your server mints one with
+// POST https://api.polotno.com/api/tokens and its server key, which never
+// reaches the page; polotno.com mints this demo's.
+let token = null;
+
+async function getToken() {
+  // Reused until 30 seconds before it expires.
+  if (token && token.expiresAt - Date.now() > 30_000) return token.value;
+  const response = await fetch('/api/demo-token', { method: 'POST' });
+  if (!response.ok) {
+    throw new Error(`Demo token failed (HTTP ${response.status})`);
+  }
+  const data = await response.json();
+  token = {
+    value: data.access_token,
+    expiresAt: Date.now() + data.expires_in * 1000,
+  };
+  return token.value;
+}
+
 const AIDesignPanel = observer(({ store }) => {
   const [prompt, setPrompt] = React.useState('');
   const [loading, setLoading] = React.useState(false);
@@ -80,10 +100,13 @@ const AIDesignPanel = observer(({ store }) => {
 
     try {
       const response = await fetch(
-        `https://api.polotno.com/api/ai/design/create?KEY=${POLOTNO_KEY}`,
+        'https://api.polotno.com/api/ai/design/create',
         {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${await getToken()}`,
+          },
           body: JSON.stringify({ prompt }),
           signal: abortController.signal,
         },

@@ -4,6 +4,53 @@ import { Button, Spinner, Textarea } from 'polotno/primitives';
 import { SectionTab } from 'polotno/side-panel';
 import { getKey } from 'polotno/utils/validate-key';
 import { getImageSize, getCrop } from 'polotno/utils/image';
+import { prepareImageInput } from 'polotno/utils/image-edit';
+
+// Paid calls carry a short-lived token. Your server mints one with
+// POST https://api.polotno.com/api/tokens and its server key, which never
+// reaches the page; polotno.com mints this demo's.
+let token = null;
+
+async function getToken() {
+  // Reused until 30 seconds before it expires.
+  if (token && token.expiresAt - Date.now() > 30_000) return token.value;
+  const response = await fetch('/api/demo-token', { method: 'POST' });
+  if (!response.ok) {
+    throw new Error(`Demo token failed (HTTP ${response.status})`);
+  }
+  const data = await response.json();
+  token = {
+    value: data.access_token,
+    expiresAt: Date.now() + data.expires_in * 1000,
+  };
+  return token.value;
+}
+
+// Edits the image with Polotno's AI edit tool and returns the result's URL.
+// The demo runs Nano Banana Lite; leave `model` out for the tool's default.
+async function editImage(src, prompt) {
+  // The tool takes a PNG, and an earlier result comes back as a JPEG:
+  // prepareImageInput encodes a PNG, within 2048 px a side.
+  const { image } = await prepareImageInput(
+    { image: await (await fetch(src)).blob(), size: await getImageSize(src) },
+    { maxSide: 2048 },
+  );
+  const body = new FormData();
+  body.append('image', image, 'image.png');
+  body.append('prompt', prompt);
+  body.append('model', 'nano-banana-lite');
+  const response = await fetch('https://api.polotno.com/api/ai/image/edit', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${await getToken()}` },
+    body,
+  });
+  if (!response.ok) {
+    const errorText = await response.text();
+    throw new Error(`API request failed: ${errorText}`);
+  }
+  const data = await response.json();
+  return data.src;
+}
 
 const LISTING_TOOLS = [
   {
@@ -76,34 +123,15 @@ const DrillDownPanel = observer(({ store, tool, onBack, onClose }) => {
     }, 600);
 
     try {
-      const imageUrl = element.src;
       const finalPrompt =
         (customPrompt || tool.prompt) + INTENSITY_PROMPTS[intensity];
 
-      const response = await fetch(
-        'https://api.polotno.com/api/ai/image-to-image?KEY=' + getKey(),
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            url: imageUrl,
-            prompt: finalPrompt,
-            model: 'nano-banana',
-          }),
-        },
-      );
-
-      if (!response.ok) {
-        const errorText = await response.text();
-        throw new Error(`API request failed: ${errorText}`);
-      }
-
-      const data = await response.json();
+      const src = await editImage(element.src, finalPrompt);
       setProgress(100);
 
-      const newSize = await getImageSize(data.url);
+      const newSize = await getImageSize(src);
       const crop = getCrop(element, newSize);
-      element.set({ src: data.url, ...crop });
+      element.set({ src, ...crop });
     } catch (error) {
       console.error('Error processing image:', error);
       alert('Error processing image: ' + error.message);
@@ -225,7 +253,7 @@ const EditImageMainPanel = observer(({ store, onSelectTool }) => {
     try {
       const imageUrl = element.src;
 
-      let data;
+      let src;
       if (action === 'remove-background') {
         const response = await fetch(
           'https://api.polotno.com/api/remove-image-background?KEY=' + getKey(),
@@ -239,7 +267,7 @@ const EditImageMainPanel = observer(({ store, onSelectTool }) => {
           const errorText = await response.text();
           throw new Error(`API request failed: ${errorText}`);
         }
-        data = await response.json();
+        src = (await response.json()).url;
       } else {
         let prompt = '';
         switch (action) {
@@ -259,28 +287,12 @@ const EditImageMainPanel = observer(({ store, onSelectTool }) => {
             return;
         }
 
-        const response = await fetch(
-          'https://api.polotno.com/api/ai/image-to-image?KEY=' + getKey(),
-          {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              url: imageUrl,
-              prompt,
-              model: 'nano-banana',
-            }),
-          },
-        );
-        if (!response.ok) {
-          const errorText = await response.text();
-          throw new Error(`API request failed: ${errorText}`);
-        }
-        data = await response.json();
+        src = await editImage(imageUrl, prompt);
       }
 
-      const newSize = await getImageSize(data.url);
+      const newSize = await getImageSize(src);
       const crop = getCrop(element, newSize);
-      element.set({ src: data.url, ...crop });
+      element.set({ src, ...crop });
     } catch (error) {
       console.error('Error with AI tool:', error);
       alert('Error: ' + error.message);
