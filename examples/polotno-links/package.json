@@ -4,10 +4,10 @@
   "description": "Links on elements, groups and words, exported to a clickable vector PDF and HTML",
   "keywords": [],
   "dependencies": {
-    "@polotno/html-export": "^0.14.1",
-    "@polotno/pdf-export": "^0.19.1",
+    "@polotno/html-export": "^0.14.2",
+    "@polotno/pdf-export": "^0.20.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.24.0",
+    "polotno": "^4.25.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

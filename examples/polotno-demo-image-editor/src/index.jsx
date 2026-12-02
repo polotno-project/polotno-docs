@@ -4,21 +4,36 @@ import { createPortal } from 'react-dom';
 import { PolotnoContainer, SidePanelWrap, WorkspaceWrap } from 'polotno';
 import { Toolbar } from 'polotno/toolbar/toolbar';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
-import { SidePanel, DEFAULT_SECTIONS } from 'polotno/side-panel';
-
-// No generic templates and no resize: this demo edits the photo in front of you.
-const SECTIONS = DEFAULT_SECTIONS.filter((s) => !['templates', 'size'].includes(s.name));
+import { SidePanel, DEFAULT_SECTIONS, AiSection } from 'polotno/side-panel';
 import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
+import { setAiTools, setTokenFunc } from 'polotno/config';
 import { Button } from 'polotno/primitives';
 import 'polotno/ui.css';
 import '../../shared/studio-theme.css';
 import template from './template.json';
 
+// Polotno AI: the AI tab and the image toolbar's AI edit menu. This demo gets
+// its tokens from polotno.com. A real app mints them on its own server, where
+// the server key stays: https://polotno.com/docs/polotno-ai
+setTokenFunc(async () => (await fetch('/api/demo-token', { method: 'POST' })).json());
+setAiTools([
+  'ai.image.generate',
+  'ai.image.expand',
+  'ai.image.replace-object',
+  'ai.image.remove-object',
+  'ai.image.upscale',
+]);
+
 // An image-focused editor. Animations are deliberately left OFF, so Polotno never
-// inserts its Videos/Animations side-panel sections. DEFAULT_SECTIONS is already
-// image-only – Templates, Text, Photos, Elements, Draw, Upload, Background, Layers,
-// Resize – so we use it as-is.
+// inserts its Videos/Animations side-panel sections. The AI tab goes first, where
+// visitors see it. No generic templates and no resize: this demo edits the photo
+// in front of you.
+const SECTIONS = [
+  AiSection,
+  ...DEFAULT_SECTIONS.filter((s) => !['ai', 'templates', 'size'].includes(s.name)),
+];
+
 const store = createStore({ key: 'HyhTCjrrUThWw9E7dO_y', showCredit: false });
 window.store = store;
 
