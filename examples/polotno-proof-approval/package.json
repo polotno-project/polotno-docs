@@ -4,9 +4,9 @@
   "description": "Proof and approval flow on top of Polotno: a designer sends a proof, the customer comments on elements and approves or asks for changes, every version is kept",
   "keywords": [],
   "dependencies": {
-    "mobx": "7.1.7",
+    "mobx": "7.1.8",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.25.0",
+    "polotno": "^4.26.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

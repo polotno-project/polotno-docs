@@ -4,8 +4,8 @@
   "description": "Demo of InDesign IDML import into Polotno editor",
   "keywords": [],
   "dependencies": {
-    "@polotno/idml-import": "^0.3.1",
-    "polotno": "^4.25.0",
+    "@polotno/idml-import": "^0.3.2",
+    "polotno": "^4.26.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

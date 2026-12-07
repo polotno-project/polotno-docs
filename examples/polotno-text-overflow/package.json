@@ -4,8 +4,8 @@
   "description": "Demo showing how to configure text overflow behavior in Polotno editor",
   "keywords": [],
   "dependencies": {
-    "mobx": "7.1.7",
-    "polotno": "^4.25.0",
+    "mobx": "7.1.8",
+    "polotno": "^4.26.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

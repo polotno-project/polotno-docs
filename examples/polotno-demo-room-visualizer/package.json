@@ -4,9 +4,9 @@
   "description": "Live demo of a photoreal 2D room visualizer built on Polotno SDK",
   "keywords": [],
   "dependencies": {
-    "mobx": "7.1.7",
+    "mobx": "7.1.8",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.25.0",
+    "polotno": "^4.26.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

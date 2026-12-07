@@ -4,9 +4,9 @@
   "description": "Lean watermark editor: locked text and image watermark placeholders you can retext, reskin, and toggle in or out of the export",
   "keywords": [],
   "dependencies": {
-    "mobx": "7.1.7",
+    "mobx": "7.1.8",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.25.0",
+    "polotno": "^4.26.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

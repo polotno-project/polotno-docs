@@ -4,9 +4,9 @@
   "description": "30 × 40 cm poster editor that sends the print PDF to Gelato's API and shows where Gelato would print it for buyers in different countries, with price and delivery time",
   "keywords": [],
   "dependencies": {
-    "mobx": "7.1.7",
+    "mobx": "7.1.8",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.25.0",
+    "polotno": "^4.26.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
