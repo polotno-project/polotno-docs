@@ -4,9 +4,9 @@
   "description": "Demo showing brand kit side panel in Polotno editor",
   "keywords": [],
   "dependencies": {
-    "konva": "^10.13.0",
+    "konva": "^10.14.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.26.0",
+    "polotno": "^4.27.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-window": "^1",

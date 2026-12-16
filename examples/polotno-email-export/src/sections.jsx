@@ -231,22 +231,24 @@ const APPROX = {
 
 function describe(w) {
   switch (w.code) {
-    case 'text-rasterized':
-      return { level: 'error', title: 'Text sent as an image', detail: `${RASTER[w.details.reason] || w.details.reason}. Not selectable, hidden when images are off.` };
-    case 'text-approximated':
+    case 'TEXT_RASTERIZED':
+      return { level: 'error', title: 'Text sent as an image', detail: `${RASTER[w.details.reason] || w.details.reason}. Readers can’t select this text or see it when images are blocked.` };
+    case 'TEXT_APPROXIMATED':
       return { level: 'warn', title: 'Looks different in some clients', detail: w.details.approximations.map((a) => APPROX[a] || a).join('. ') };
-    case 'font-fallback':
+    case 'FONT_NOT_EMBEDDED':
       return { level: 'info', title: `${w.details.family} falls back to ${w.details.fallback}`, detail: 'Gmail, Outlook and Yahoo do not load web fonts.' };
-    case 'text-tight':
+    case 'TEXT_TIGHT':
       return { level: 'warn', title: 'Line height too tight', detail: 'Classic Outlook may clip the tops of letters.' };
-    case 'text-too-small':
+    case 'TEXT_TOO_SMALL':
       return { level: 'warn', title: 'Text under 14 px', detail: `${Math.round(w.details.fontSize)} px after scaling to the email width.` };
-    case 'text-low-contrast':
+    case 'TEXT_LOW_CONTRAST':
       return { level: 'warn', title: 'Low contrast with images off', detail: `${w.details.ratio.toFixed(1)}:1 against the cell colour. Aim for 3:1 or more.` };
-    case 'html-over-budget':
+    case 'HTML_OVER_BUDGET':
       return { level: 'error', title: 'Email too large', detail: 'Gmail clips messages near 102 KB.' };
-    case 'style-over-budget':
+    case 'STYLE_OVER_BUDGET':
       return { level: 'warn', title: 'Web-font CSS left out', detail: "Over Gmail's 16 KB style limit." };
+    case 'LINK_UNAVAILABLE':
+      return { level: 'warn', title: 'Link omitted', detail: 'The linked page has no web address.' };
     default:
       return { level: 'info', title: w.code, detail: w.message };
   }
@@ -265,35 +267,39 @@ const kb = (b) => `${(b / 1024).toFixed(1)} KB`;
 
 const AuditPanel = observer(({ store }) => {
   const items = email.warnings
-    .map((w) => ({ w, ...describe(w), fixes: fixesFor(w, w.elementId && store.getElementById(w.elementId)) }))
+    .map((w) => {
+      const { pageId, elementId } = w.details;
+      const element = elementId && store.getElementById(elementId);
+      return { pageId, element, ...describe(w), fixes: fixesFor(w, element) };
+    })
     .sort((a, b) => ORDER[a.level] - ORDER[b.level]);
   const fixable = items.filter((i) => i.fixes.length);
   // The first fix of each issue: the one that keeps the design closest.
   const fixAll = () => store.history.transaction(() => fixable.forEach((i) => i.fixes[0].apply()));
   const fix = (f) => store.history.transaction(() => f.apply());
-  const select = (w) => {
-    if (w.pageId && store.activePage?.id !== w.pageId) store.selectPage(w.pageId);
-    if (w.elementId && store.getElementById(w.elementId)) store.selectElements([w.elementId]);
+  const select = (pageId, element) => {
+    if (pageId && store.activePage?.id !== pageId) store.selectPage(pageId);
+    if (element) store.selectElements([element.id]);
   };
   const { stats } = email;
   return (
     <div style={S.panel}>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8 }}>
-        <Stat value={stats.live} label="Live texts" />
-        <Stat value={stats.image} label="Texts as images" />
+        <Stat value={stats.live} label="Live text blocks" />
+        <Stat value={stats.image} label="Text as images" />
         <Stat value={kb(stats.bytes)} label="of 102 KB" />
       </div>
       <p style={S.muted}>
         {email.running
           ? 'Checking…'
-          : `Checked against Gmail, Outlook, Apple Mail and Yahoo after every edit, as ${recipientLabel()} gets it.`}
+          : `Checked for Gmail, Outlook, Apple Mail and Yahoo using the email for ${recipientLabel()}.`}
       </p>
       {email.error && (
         <p style={{ ...S.muted, color: T.destructive }}>
           Export failed: {email.error.details?.reason || email.error.code || ''} {email.error.message}
         </p>
       )}
-      {items.length === 0 && !email.running && <p style={S.muted}>No issues. Every text is live.</p>}
+      {items.length === 0 && !email.running && !email.error && <p style={S.muted}>No issues found.</p>}
       {fixable.length > 1 && (
         <Button onClick={fixAll} disabled={email.running}>
           {Icons.fix({ size: 16 })}
@@ -301,15 +307,15 @@ const AuditPanel = observer(({ store }) => {
         </Button>
       )}
       <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-        {items.map(({ w, level, title, detail, fixes }, i) => (
+        {items.map(({ pageId, element, level, title, detail, fixes }, i) => (
           <div
             key={i}
-            onClick={() => select(w)}
-            style={{ ...S.card, cursor: w.elementId ? 'pointer' : 'default' }}
+            onClick={() => select(pageId, element)}
+            style={{ ...S.card, cursor: pageId || element ? 'pointer' : 'default' }}
           >
             <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
               <span style={LEVEL[level].badge}>{LEVEL[level].label}</span>
-              <span style={BADGE.outline}>{w.pageId === MOBILE ? 'Mobile' : 'Desktop'}</span>
+              {pageId && <span style={BADGE.outline}>{pageId === MOBILE ? 'Mobile' : 'Desktop'}</span>}
             </div>
             <span style={S.title}>{title}</span>
             <span style={S.muted}>{detail}</span>

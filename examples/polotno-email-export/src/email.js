@@ -101,7 +101,9 @@ export async function runExport(store) {
     const { images } = exported;
     const html = fixTableLayout(exported.html);
     const texts = json.pages.flatMap((p) => collectTexts(p.children));
-    const rasterized = new Set(warnings.filter((w) => w.code === 'text-rasterized').map((w) => w.elementId));
+    const rasterized = new Set(
+      warnings.filter((w) => w.code === 'TEXT_RASTERIZED').map((w) => w.details.elementId)
+    );
     blobUrls.forEach((u) => URL.revokeObjectURL(u));
     slices = uploaded;
     let previewHtml = html;

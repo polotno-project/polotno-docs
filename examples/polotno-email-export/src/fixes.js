@@ -34,19 +34,19 @@ const APPROX_FIX = {
 export function fixesFor(warning, el) {
   if (!el) return [];
   switch (warning.code) {
-    case 'text-rasterized':
+    case 'TEXT_RASTERIZED':
       return (RASTER_FIXES[warning.details.reason] || []).map((f) => ({
         label: typeof f.label === 'function' ? f.label(el) : f.label,
         apply: () => f.apply(el),
       }));
-    case 'text-approximated': {
+    case 'TEXT_APPROXIMATED': {
       const attrs = Object.assign({}, ...warning.details.approximations.map((a) => APPROX_FIX[a] || {}));
       if (warning.details.approximations.includes('gradient-solid')) attrs.fill = firstColor(el.fill);
       return [{ label: 'Make it look the same everywhere', apply: () => el.set(attrs) }];
     }
-    case 'text-too-small':
+    case 'TEXT_TOO_SMALL':
       return [{ label: 'Set to 14 px', apply: () => el.set({ fontSize: 14 }) }];
-    case 'text-tight':
+    case 'TEXT_TIGHT':
       return [{ label: 'Loosen line height', apply: () => el.set({ lineHeight: Math.max(1.3, el.lineHeight || 0) }) }];
     default:
       return [];

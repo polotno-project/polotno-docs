@@ -2,6 +2,9 @@ packages:
   - "*"
 overrides:
   vite: ^8
+  # An optional peer of konva: pnpm installs one konva per version of it, and a
+  # demo with two konvas draws in one and exports from the other, which fails.
+  "@napi-rs/canvas": ^1.2.1
 verifyDepsBeforeRun: error
 allowBuilds:
   esbuild: true
