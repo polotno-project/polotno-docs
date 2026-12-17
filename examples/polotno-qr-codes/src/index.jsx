@@ -8,7 +8,7 @@ import { Toolbar } from 'polotno/toolbar/toolbar';
 import { PagesTimeline } from 'polotno/pages-timeline';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
-import { QrSection, getQR, getQRLink } from './QrSection';
+import { QrSection, getQR, getQRLink } from './components/side-panel/qr-code';
 
 // import all default sections
 import { DEFAULT_SECTIONS } from 'polotno/side-panel';

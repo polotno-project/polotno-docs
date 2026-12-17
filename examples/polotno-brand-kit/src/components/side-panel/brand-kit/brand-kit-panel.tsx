@@ -3,8 +3,8 @@ import React from 'react';
 import {BrandKitContext} from './context';
 import {createIndexedDbBrandKitContext} from './indexeddb-storage';
 import {ColorsPanel} from './colors-panel';
-import {StoreType} from 'polotno/model/store';
-import {SectionTab} from 'polotno/side-panel/tab-button';
+import type {StoreType} from 'polotno/model/store';
+import {SectionTab, type Section} from 'polotno/side-panel';
 import {FontPanel} from './font-panel';
 import {AssetsPanel} from './assets-panel';
 import {t} from 'polotno/utils/l10n';
@@ -85,7 +85,7 @@ const BrandKitPanel = ({store}: BrandKitPanelProps) => {
   );
 };
 
-export const BrandKitSection = {
+export const BrandKitSection: Section = {
   name: 'brand-kit',
   Tab: (props) => (
       <SectionTab name={t('sidePanel.brandKit')} {...props}>

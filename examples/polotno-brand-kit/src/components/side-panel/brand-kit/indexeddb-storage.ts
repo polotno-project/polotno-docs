@@ -1,4 +1,4 @@
-import {
+import type {
   Asset,
   AssetsContext,
   BrandKitContextType,
@@ -22,7 +22,7 @@ export type BrandKitIndexedDbOptions = {
   };
 };
 
-const DEFAULT_OPTIONS: Required<BrandKitIndexedDbOptions> = {
+const DEFAULT_OPTIONS = {
   dbName: 'BrandKitDB',
   version: 3,
   storeNames: {
@@ -32,7 +32,7 @@ const DEFAULT_OPTIONS: Required<BrandKitIndexedDbOptions> = {
   },
 };
 
-function openDb(opts: Required<BrandKitIndexedDbOptions>): Promise<IDBDatabase> {
+function openDb(opts: typeof DEFAULT_OPTIONS): Promise<IDBDatabase> {
   return new Promise((resolve, reject) => {
     if (typeof indexedDB === 'undefined') {
       reject(new Error('IndexedDB is not available in this environment.'));
@@ -112,7 +112,7 @@ function paginateFromIndexedDB<T = any>(
   req: PageRequest, 
   filter?: (item: T) => boolean
 ): PageResult<T> {
-  const { page, pageSize, query } = req;
+  const { page, pageSize } = req;
   const filtered = filter ? items.filter(filter) : items;
   const total = filtered.length;
   const start = Math.max(0, (page - 1) * pageSize);
@@ -137,11 +137,11 @@ export function createIndexedDbBrandKitContext<
   T extends Typography = Typography,
   A extends Asset = Asset
 >(options?: BrandKitIndexedDbOptions): BrandKitContextType<C, T, A> {
-  const opts: Required<BrandKitIndexedDbOptions> = {
+  const opts: typeof DEFAULT_OPTIONS = {
     ...DEFAULT_OPTIONS,
     ...options,
     storeNames: { ...DEFAULT_OPTIONS.storeNames, ...(options?.storeNames ?? {}) },
-  } as Required<BrandKitIndexedDbOptions>;
+  };
   
   const colorsCtx: ColorsContext<C> = {
     listColors: async (req: PageRequest) => {
@@ -166,18 +166,18 @@ export function createIndexedDbBrandKitContext<
         console.warn('BrandKit: failed to read color from IndexedDB', e);
       }
     },
-    createColor: async (color: C) => {
+    createColor: async (color) => {
       try {
         const db = await openDb(opts);
-        await create<C>(db, opts.storeNames.colors, { ...color, createdAt: new Date() });
+        await create(db, opts.storeNames.colors, { ...color, createdAt: new Date() });
       } catch (e) {
         console.warn('BrandKit: failed to create color', e);
       }
     },
-    updateColor: async (color: C) => {
+    updateColor: async (color) => {
       try {
         const db = await openDb(opts);
-        await put<C>(db, opts.storeNames.colors, color);
+        await put(db, opts.storeNames.colors, color);
       } catch (e) {
         console.warn('BrandKit: failed to update color', e);
       }
@@ -217,18 +217,18 @@ export function createIndexedDbBrandKitContext<
         console.warn('BrandKit: failed to read typography from IndexedDB', e);
       }
     },
-    createTypography: async (item: T) => {
+    createTypography: async (item) => {
       try {
         const db = await openDb(opts);
-        await create<T>(db, opts.storeNames.typography, { ...item, createdAt: new Date() });
+        await create(db, opts.storeNames.typography, { ...item, createdAt: new Date() });
       } catch (e) {
         console.warn('BrandKit: failed to create typography', e);
       }
     },
-    updateTypography: async (item: T) => {
+    updateTypography: async (item) => {
       try {
         const db = await openDb(opts);
-        await put<T>(db, opts.storeNames.typography, item);
+        await put(db, opts.storeNames.typography, item);
       } catch (e) {
         console.warn('BrandKit: failed to update typography', e);
       }
@@ -264,18 +264,18 @@ export function createIndexedDbBrandKitContext<
         console.warn('BrandKit: failed to read asset from IndexedDB', e);
       }
     },
-    createAsset: async (item: A) => {
+    createAsset: async (item) => {
       try {
         const db = await openDb(opts);
-        await create<A>(db, opts.storeNames.assets, { ...item, createdAt: new Date() });
+        await create(db, opts.storeNames.assets, { ...item, createdAt: new Date() });
       } catch (e) {
         console.warn('BrandKit: failed to create asset', e);
       }
     },
-    updateAsset: async (item: A) => {
+    updateAsset: async (item) => {
       try {
         const db = await openDb(opts);
-        await put<A>(db, opts.storeNames.assets, item);
+        await put(db, opts.storeNames.assets, item);
       } catch (e) {
         console.warn('BrandKit: failed to update asset', e);
       }

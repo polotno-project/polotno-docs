@@ -2,9 +2,8 @@ import React from 'react';
 import styled from 'polotno/utils/styled';
 import { Spinner } from 'polotno/primitives';
 
-const GridContainer = styled('div')<{ columns?: number }>`
+const GridContainer = styled('div')`
     display: grid;
-    grid-template-columns: repeat(${props => props.columns || 3}, 1fr);
     gap: 10px;
     padding: 10px;
     height: calc(100% - 70px);
@@ -94,7 +93,7 @@ export const Grid = <T extends { id: number | string }>(
   };
   
   return (
-    <GridContainer columns={columns} onScroll={handleScroll}>
+    <GridContainer style={{ gridTemplateColumns: `repeat(${columns}, 1fr)` }} onScroll={handleScroll}>
       {items?.map((item) => renderItem(item))}
       
       {isLoadingItems && (

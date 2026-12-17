@@ -1,9 +1,9 @@
 import React, {useMemo} from 'react';
 import {observer} from 'mobx-react-lite';
 import { Button, Input } from 'polotno/primitives';
-import {Asset, useBrandKit} from './context';
+import {type Asset, useBrandKit} from './context';
 import {useInfiniteAPI} from 'polotno/utils/use-api';
-import {StoreType} from 'polotno/model/store';
+import type {StoreType} from 'polotno/model/store';
 import {t} from 'polotno/utils/l10n';
 import {Grid, GridItem, ItemActions, ItemInfo, ItemPreview} from './grid';
 import {BrandKitDeleteAlert, BrandKitHeader, BrandKitModal, BrandKitModalActions} from './shared-components';
@@ -38,14 +38,6 @@ export function setAssetUploadFunc(func: typeof uploadFunc) {
   uploadFunc = func;
 }
 
-const getFileType = (file: File): 'image' | 'svg' => {
-  const {type} = file;
-  if (type.indexOf('svg') >= 0) {
-    return 'svg';
-  }
-  return 'image';
-};
-
 const isImageFile = (file: File): boolean => {
   const validTypes = ['image/png', 'image/jpeg', 'image/jpg', 'image/svg+xml'];
   return validTypes.includes(file.type);
@@ -77,7 +69,7 @@ export const AssetsPanel = observer(({store, columns = 2}: AssetsPanelProps) => 
   }, [formState.file, editingAsset]);
   
   const PAGE_SIZE = 20;
-  const {loadMore, isReachingEnd, items, isLoading: isLoadingItems, error, reset, setQuery} =
+  const {loadMore, isReachingEnd, items, isLoading: isLoadingItems, reset, setQuery} =
       useInfiniteAPI({
         defaultQuery: '',
         getAPI: ({page, query}) => JSON.stringify({type: 'assets', page, query, pageSize: PAGE_SIZE}),

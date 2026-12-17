@@ -2,23 +2,18 @@ import React from 'react';
 import Konva from 'konva';
 import { observer } from 'mobx-react-lite';
 import { Button, Input } from 'polotno/primitives';
-import { Color, useBrandKit } from './context';
+import { type Color, useBrandKit } from './context';
 import { useInfiniteAPI } from 'polotno/utils/use-api';
-import { StoreType } from 'polotno/model/store';
+import type { StoreType } from 'polotno/model/store';
 import { ColorPicker } from 'polotno/toolbar/color-picker';
-import styled from 'polotno/utils/styled';
 import { t } from 'polotno/utils/l10n';
 import { Grid, GridItem, ItemActions, ItemInfo, ItemPreview } from './grid';
 import { BrandKitDeleteAlert, BrandKitHeader, BrandKitModal, BrandKitModalActions } from './shared-components';
 
 function colorToHex(color: string) {
-  const { r, g, b } = Konva.Util.colorToRGBA(color);
-  return Konva.Util._rgbToHex(r, g, b);
+  const rgb = Konva.Util.colorToRGBA(color);
+  return rgb ? Konva.Util._rgbToHex(rgb.r, rgb.g, rgb.b) : '000000';
 }
-
-const ColorPreview = styled(ItemPreview)<{ color: string }>`
-    background-color: ${props => props.color};
-`;
 
 interface ColorsPanelProps {
   store: StoreType;
@@ -44,7 +39,7 @@ export const ColorsPanel = observer(({ store, columns = 3 }: ColorsPanelProps) =
   const [isLoading, setIsLoading] = React.useState(false);
   
   const PAGE_SIZE = 20;
-  const { loadMore, isReachingEnd, items, isLoading: isLoadingItems, error, reset, setQuery } =
+  const { loadMore, isReachingEnd, items, isLoading: isLoadingItems, reset, setQuery } =
     useInfiniteAPI({
       defaultQuery: '',
       getAPI: ({ page, query }) => JSON.stringify({ type: 'colors', page, query, pageSize: PAGE_SIZE }),
@@ -58,7 +53,7 @@ export const ColorsPanel = observer(({ store, columns = 3 }: ColorsPanelProps) =
   const handleColorSelect = (color: Color) => {
     // if no elements selected set background color for the active page
     if (!store.selectedElements.length) {
-      store.activePage.set({
+      store.activePage?.set({
         background: `#${color.hex}`
       });
     }
@@ -70,15 +65,11 @@ export const ColorsPanel = observer(({ store, columns = 3 }: ColorsPanelProps) =
   
   const handleCreateColor = () => {
     setEditingColor(null);
-    let color: string;
-    if (store.selectedElements.length) {
-      color = colorToHex(store.selectedElements[0].fill);
-    } else if (!store.activePage.background.startsWith('http')) {
-      color = colorToHex(store.activePage.background);
-    }
+    const selected = store.selectedElements[0];
+    const color = selected && 'fill' in selected ? selected.fill : store.activePage?.background;
     setFormState({
       name: '',
-      hex: color || '#000000'
+      hex: typeof color === 'string' && !color.startsWith('http') ? colorToHex(color) : '000000'
     });
     setIsModalOpen(true);
   };
@@ -154,8 +145,8 @@ export const ColorsPanel = observer(({ store, columns = 3 }: ColorsPanelProps) =
   
   const renderColorItem = (color: Color) => (
     <GridItem key={color.id}>
-      <ColorPreview
-        color={`#${color.hex}`}
+      <ItemPreview
+        style={{ backgroundColor: `#${color.hex}` }}
         onClick={() => handleColorSelect(color)}
       />
       <ItemInfo>{color.name}</ItemInfo>

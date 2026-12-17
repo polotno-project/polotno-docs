@@ -22,16 +22,15 @@ export const HeaderContainer = styled('div')`
 interface BrandKitHeaderProps {
   onAddClick: () => void;
   addButtonText: string;
-  addIcon?: string;
   onSearch: (query: string) => void;
 }
 
 export const BrandKitHeader: React.FC<BrandKitHeaderProps> = ({
   onAddClick,
   addButtonText,
-  addIcon = "plus",
   onSearch
-}) => {return (
+}) => {
+  return (
     <HeaderContainer>
       <SearchInput
         placeholder={t('sidePanel.searchPlaceholder')}

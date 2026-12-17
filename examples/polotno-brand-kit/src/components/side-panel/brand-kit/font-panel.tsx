@@ -10,9 +10,9 @@ import {
   PopoverContent,
   Separator,
 } from 'polotno/primitives';
-import {Typography, useBrandKit} from './context';
+import {type Typography, useBrandKit} from './context';
 import {useInfiniteAPI} from 'polotno/utils/use-api';
-import {StoreType} from 'polotno/model/store';
+import type {StoreType} from 'polotno/model/store';
 import styled from 'polotno/utils/styled';
 import {t} from 'polotno/utils/l10n';
 import {Grid, GridItem, ItemActions, ItemInfo, ItemPreview} from './grid';
@@ -21,7 +21,7 @@ import {fetcher} from 'polotno/toolbar/text-toolbar';
 import useSWR from 'swr';
 import {getGoogleFontImage, getGoogleFontsListAPI} from 'polotno/utils/api';
 import {getFontsList, globalFonts, isGoogleFontChanged} from 'polotno/utils/fonts';
-import {TextElementType} from 'polotno/model/text-model';
+import type {TextElementType} from 'polotno/model/text-model';
 import {FixedSizeList} from 'react-window';
 
 const Image = styled('img')`
@@ -32,7 +32,13 @@ const Image = styled('img')`
     }
 `;
 
-const FontItem = ({fontFamily, handleClick, modifiers, store, isCustom}) => {
+const FontItem = ({fontFamily, handleClick, active, store, isCustom}: {
+  fontFamily: string;
+  handleClick: () => void;
+  active: boolean;
+  store: StoreType;
+  isCustom: boolean;
+}) => {
   const [useImagePreview, setUseImagePreview] = React.useState(!isCustom);
   
   React.useEffect(() => {
@@ -64,14 +70,13 @@ const FontItem = ({fontFamily, handleClick, modifiers, store, isCustom}) => {
   );
   return (
       <div
-          onClick={modifiers.disabled ? undefined : handleClick}
+          onClick={handleClick}
           style={{
             fontFamily: '"' + fontFamily + '"',
             padding: '6px 10px',
-            cursor: modifiers.disabled ? 'default' : 'pointer',
+            cursor: 'pointer',
             borderRadius: 4,
-            background: modifiers.active ? 'var(--pn-accent, #eee)' : 'transparent',
-            opacity: modifiers.disabled ? 0.5 : 1,
+            background: active ? 'var(--pn-accent, #eee)' : 'transparent',
           }}
       >
         {inner}
@@ -79,29 +84,13 @@ const FontItem = ({fontFamily, handleClick, modifiers, store, isCustom}) => {
   );
 };
 
-const SearchInput = ({onChange, defaultValue}) => {
-  const ref = React.useRef(null);
-  React.useEffect(() => {
-    if (ref.current) {
-      ref.current.focus();
-    }
-  }, []);
-  return (
-      <Input
-          ref={ref}
-          defaultValue={defaultValue}
-          onChange={(e) => onChange(e.target.value)}
-      />
-  );
-};
-
-const FontMenu = ({
-                    store,
-                    fonts,
-                    activeFont,
-                    activeFontLabel,
-                    onFontSelect,
-                  }) => {
+const FontMenu = ({store, fonts, activeFont, activeFontLabel, onFontSelect}: {
+  store: StoreType;
+  fonts: string[];
+  activeFont: string;
+  activeFontLabel: string;
+  onFontSelect: (family: string) => void;
+}) => {
   const [query, setQuery] = React.useState('');
   
   const filteredFonts = fonts.filter((font) => {
@@ -112,12 +101,9 @@ const FontMenu = ({
       <Popover>
         <PopoverContent>
             <div>
-              <SearchInput onChange={(val) => setQuery(val)} defaultValue={query}/>
+              <Input autoFocus onChange={(e) => setQuery(e.target.value)} value={query} />
               <div style={{paddingTop: '5px'}}>
                 <FixedSizeList
-                    innerElementType={React.forwardRef((props, ref) => (
-                        <div ref={ref} {...props} />
-                    ))}
                     height={Math.min(400, filteredFonts.length * 30) + 10}
                     width={210}
                     itemCount={filteredFonts.length}
@@ -129,12 +115,12 @@ const FontMenu = ({
                             <FontItem
                                 key={item}
                                 fontFamily={item}
-                                modifiers={{active: activeFont === item}}
+                                active={activeFont === item}
                                 handleClick={() => onFontSelect(item)}
                                 store={store}
                                 isCustom={
-                                    store.fonts.find((f) => f.fontFamily === item) ||
-                                    globalFonts.find((f) => f.fontFamily === item)
+                                    store.fonts.some((f) => f.fontFamily === item) ||
+                                    globalFonts.some((f) => f.fontFamily === item)
                                 }
                             />
                           </div>
@@ -164,29 +150,6 @@ const FontMenu = ({
   );
 };
 
-const FontPreview = styled(ItemPreview)<{
-  fontFamily: string;
-  fontSize: number;
-  bold?: boolean;
-  strikethrough?: boolean;
-  underline?: boolean;
-  italic?: boolean;
-}>`
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #f5f8fa;
-    font-family: ${props => props.fontFamily};
-    font-size: ${props => Math.min(props.fontSize, 24)}px;
-    font-weight: ${props => props.bold ? 'bold' : 'normal'};
-    font-style: ${props => props.italic ? 'italic' : 'normal'};
-    color: #2c3e50;
-    text-align: center;
-    padding: 8px;
-    line-height: 1.2;
-    text-decoration: ${props => `${props.underline ? 'underline' : ''} ${props.strikethrough ? 'line-through' : ''}`.trim()};
-`;
-
 const FontFormGroup = ({ label, labelFor, style, children }: any) => (
   <div style={{ marginBottom: 15, ...style }}>
     <label
@@ -213,6 +176,16 @@ interface FontFormState {
   italic: boolean;
   underline: boolean;
   strikethrough: boolean;
+}
+
+function previewStyle(font: FontFormState): React.CSSProperties {
+  return {
+    fontFamily: font.fontFamily,
+    fontSize: Math.min(font.fontSize, 24),
+    fontWeight: font.bold ? 'bold' : 'normal',
+    fontStyle: font.italic ? 'italic' : 'normal',
+    textDecoration: `${font.underline ? 'underline' : ''} ${font.strikethrough ? 'line-through' : ''}`.trim(),
+  };
 }
 
 const defaultFontFormState: FontFormState = {
@@ -284,7 +257,7 @@ export const FontPanel = observer(({store, columns = 3}: FontPanelProps) => {
   const [isLoading, setIsLoading] = React.useState(false);
   
   const PAGE_SIZE = 20;
-  const {loadMore, isReachingEnd, items, isLoading: isLoadingItems, error, reset, setQuery} =
+  const {loadMore, isReachingEnd, items, isLoading: isLoadingItems, reset, setQuery} =
       useInfiniteAPI({
         defaultQuery: '',
         getAPI: ({page, query}) => JSON.stringify({type: 'typography', page, query, pageSize: PAGE_SIZE}),
@@ -413,17 +386,21 @@ export const FontPanel = observer(({store, columns = 3}: FontPanelProps) => {
   
   const renderFontItem = (font: Typography) => (
       <GridItem key={font.id}>
-        <FontPreview
-            fontFamily={font.fontFamily}
-            fontSize={font.fontSize}
-            bold={font.bold}
-            italic={font.italic}
-            strikethrough={font.strikethrough}
-            underline={font.underline}
+        <ItemPreview
+            style={{
+              display: 'grid',
+              placeItems: 'center',
+              backgroundColor: '#f5f8fa',
+              color: '#2c3e50',
+              textAlign: 'center',
+              padding: 8,
+              lineHeight: 1.2,
+              ...previewStyle(font),
+            }}
             onClick={() => handleFontSelect(font)}
         >
           {t('brandKit.sampleText')}
-        </FontPreview>
+        </ItemPreview>
         <ItemInfo>
           <div style={{fontWeight: 'bold'}}>{font.name}</div>
           <div style={{fontSize: '10px', color: '#666'}}>
@@ -502,7 +479,7 @@ export const FontPanel = observer(({store, columns = 3}: FontPanelProps) => {
               <NumericInput
                   id="font-size"
                   value={formState.fontSize}
-                  onValueChange={(value) => setFormState({...formState, fontSize: value || 16})}
+                  onValueChange={(value: number) => setFormState({...formState, fontSize: value || 16})}
                   min={8}
                   max={200}
               />
@@ -513,7 +490,7 @@ export const FontPanel = observer(({store, columns = 3}: FontPanelProps) => {
             <NumericInput
                 id="line-height"
                 value={formState.lineHeight}
-                onValueChange={(value) => setFormState({...formState, lineHeight: value || 1.2})}
+                onValueChange={(value: number) => setFormState({...formState, lineHeight: value || 1.2})}
                 min={0.5}
                 max={3}
             />
@@ -555,12 +532,8 @@ export const FontPanel = observer(({store, columns = 3}: FontPanelProps) => {
             <div style={{marginBottom: '8px', fontWeight: 'bold'}}>{t('brandKit.preview')}:</div>
             <div
                 style={{
-                  fontFamily: formState.fontFamily,
-                  fontSize: `${Math.min(formState.fontSize, 24)}px`,
-                  fontWeight: formState.bold ? 'bold' : 'normal',
-                  fontStyle: formState.italic ? 'italic' : 'normal',
+                  ...previewStyle(formState),
                   lineHeight: formState.lineHeight,
-                  textDecoration: `${formState.underline ? 'underline' : ''} ${formState.strikethrough ? 'line-through' : ''}`.trim(),
                   padding: '10px',
                   border: '1px solid #ccc',
                   borderRadius: '4px',

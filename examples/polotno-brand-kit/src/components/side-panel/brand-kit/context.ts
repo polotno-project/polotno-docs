@@ -55,7 +55,7 @@ type WithOptional<T, K extends keyof T> =
 export interface ColorsContext<C extends Color = Color> {
   // pagination-friendly method
   listColors: (req: PageRequest) => Promise<PageResult<C>>;
-  getColorById: (id: number) => Promise<C> | undefined;
+  getColorById: (id: number) => Promise<C | undefined>;
   createColor: (color: WithOptional<C, 'id' | 'createdAt'>) => Promise<void>;
   updateColor: (color: WithOptional<C, 'id' | 'createdAt'>) => Promise<void>;
   deleteColor: (id: number) => Promise<void>;
@@ -63,7 +63,7 @@ export interface ColorsContext<C extends Color = Color> {
 
 export interface TypographyContext<T extends Typography = Typography> {
   listTypography: (req: PageRequest) => Promise<PageResult<T>>;
-  getTypographyById: (id: number) => Promise<T> | undefined;
+  getTypographyById: (id: number) => Promise<T | undefined>;
   createTypography: (typography: WithOptional<T, 'id' | 'createdAt'>) => Promise<void>;
   updateTypography: (typography: WithOptional<T, 'id' | 'createdAt'>) => Promise<void>;
   deleteTypography: (id: number) => Promise<void>;
@@ -71,7 +71,7 @@ export interface TypographyContext<T extends Typography = Typography> {
 
 export interface AssetsContext<A extends Asset = Asset> {
   listAssets: (req: PageRequest) => Promise<PageResult<A>>;
-  getAssetById: (id: number) => Promise<A> | undefined;
+  getAssetById: (id: number) => Promise<A | undefined>;
   createAsset: (asset: WithOptional<A, 'id' | 'createdAt'>) => Promise<void>;
   updateAsset: (asset: WithOptional<A, 'id' | 'createdAt'>) => Promise<void>;
   deleteAsset: (id: number) => Promise<void>;
