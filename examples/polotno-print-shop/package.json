@@ -1,0 +1,42 @@
+{
+  "name": "@polotno-docs/polotno-print-shop",
+  "version": "1.0.0",
+  "description": "Personalize a travel poster, preview the trimmed print in a frame and download a vector PDF with bleed at the selected size.",
+  "polotnoExample": {
+    "type": "application",
+    "sourceFiles": [
+      "package.json",
+      "README.md",
+      "index.html",
+      "vite.config.js",
+      "src/coast.js",
+      "src/index.jsx",
+      "src/poster.js"
+    ],
+    "guide": "/demo/print-shop",
+    "useCases": ["print-on-demand", "posters"],
+    "features": ["framed-preview", "bleed", "vector-pdf"]
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/anton": "^5",
+    "@fontsource/ibm-plex-mono": "^5",
+    "@polotno/pdf-export": "^0.22.0",
+    "@polotno/schema": "^0.15.3",
+    "lucide-react": "^1.74.0",
+    "mobx-react-lite": "^5.1.4",
+    "polotno": "^4.27.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6",
+    "vite": "^8"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}

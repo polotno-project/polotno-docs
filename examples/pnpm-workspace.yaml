@@ -2,6 +2,8 @@ packages:
   - "*"
 overrides:
   vite: ^8
+  # Angular CLI 18 relies on the Vite 5 development server API.
+  "@angular/build@18>vite": "~5.4.17"
   # An optional peer of konva: pnpm installs one konva per version of it, and a
   # demo with two konvas draws in one and exports from the other, which fails.
   "@napi-rs/canvas": ^1.2.1

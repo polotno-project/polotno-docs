@@ -1,8 +1,15 @@
-# Vue
+# Polotno in Vue 3
 
-Demo showing how to integrate Polotno with Vue.js using Vite.
+Vue mounts the editor in `src/App.vue`. Its header reads the page count
+from the store, adds pages and saves one draft in this browser. Click
+**Add page**, then **Save draft** and reload to reopen the design.
 
-## Links
+## Run locally
 
-- [Open Demo](http://polotno.com/docs/examples/polotno-vue/index.html)
-- [Edit in CodeSandbox](https://codesandbox.io/embed/github/polotno-project/polotno-docs/tree/main/examples/polotno-vue?fontsize=14&hidenavigation=1&theme=dark&view=preview)
+1. Set `VITE_POLOTNO_KEY` in `.env.local` to a
+   [browser key](https://polotno.com/docs/overview#2-get-an-api-key) for
+   `http://localhost:*`. Use `localhost` as the host when you open
+   the app.
+2. Run `pnpm install`, then `pnpm dev` and open the local URL.
+
+[Vue guide](https://polotno.com/docs/vue-js) · [Live demo](https://polotno.com/docs/examples/polotno-vue/index.html) · [Edit in CodeSandbox](https://codesandbox.io/s/github/polotno-project/polotno-docs/tree/main/examples/polotno-vue)

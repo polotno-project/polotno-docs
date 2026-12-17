@@ -1,7 +1,46 @@
-.header {
-  height: 10vh;
+:host {
   display: flex;
-  align-items: center;
-  justify-content: center;
   flex-direction: column;
+  height: 100dvh;
+}
+
+.editor {
+  flex: 1;
+  min-height: 0;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  font: 14px system-ui, sans-serif;
+  color: #475569;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+strong {
+  color: #171717;
+  margin-right: auto;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 500;
+  padding: 7px 12px;
+  border: 0;
+  border-radius: 7px;
+  color: #171717;
+  background: #f1f5f9;
+}
+
+button:last-of-type {
+  color: white;
+  background: #ad174d;
+}
+
+button:hover {
+  filter: brightness(0.94);
 }

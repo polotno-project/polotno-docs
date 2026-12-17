@@ -1,17 +1,10 @@
-<!--The content below is only a placeholder and can be replaced.-->
-<div>
-  <div *mobxAutorun class="header">
-    <div>
-      This header is controlled by Angular. It can be used to display the number
-      of pages: {{ store.pages.length }}
-    </div>
-    <div>
-      <button (click)="store.addPage()">Add Page</button>
-    </div>
-  </div>
-  <div id="editor"></div>
-
-  
-<!--   this style may not be required, if it already correctly loaded from editor.tsx -->
-<!--   I added it here just for website demo -->
-  </div>
+<header>
+  <strong>Angular</strong>
+  <span role="status">{{ message() }}</span>
+  @if (store(); as design) {
+    <span>{{ pageCount() }} {{ pageCount() === 1 ? 'page' : 'pages' }}</span>
+    <button type="button" (click)="design.addPage()">Add page</button>
+    <button type="button" (click)="save(design)">Save draft</button>
+  }
+</header>
+<div #editor class="editor"></div>

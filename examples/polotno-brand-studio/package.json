@@ -1,0 +1,44 @@
+{
+  "name": "@polotno-docs/polotno-brand-studio",
+  "version": "1.0.0",
+  "description": "A white-label brand workspace with demo sign-in, designer and reviewer roles, a shared asset library and projects saved in the browser.",
+  "polotnoExample": {
+    "type": "application",
+    "sourceFiles": [
+      "package.json",
+      "README.md",
+      "index.html",
+      "vite.config.js",
+      "src/assets.jsx",
+      "src/campaigns.js",
+      "src/editor.jsx",
+      "src/index.jsx",
+      "src/ridge.svg",
+      "src/storage.js",
+      "src/studio.css"
+    ],
+    "guide": "/demo/brand-studio",
+    "useCases": ["white-label", "team-workspace", "saas"],
+    "features": ["roles", "asset-library", "autosave", "png-export"]
+  },
+  "dependencies": {
+    "@polotno/image-export": "^0.7.0",
+    "idb-keyval": "^6.2.2",
+    "lucide-react": "^1.72.0",
+    "mobx-react-lite": "^5.1.4",
+    "polotno": "^4.27.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6",
+    "vite": "^8"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module"
+}

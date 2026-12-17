@@ -1,7 +1,14 @@
 {
   "name": "@polotno-docs/polotno-demo-apparel",
   "version": "1.0.0",
-  "description": "Live demo of a t-shirt product customizer built on Polotno SDK",
+  "description": "Customize both sides of a T-shirt and export the print area without the garment or guides.",
+  "polotnoExample": {
+    "type": "application",
+    "name": "T-shirt customizer",
+    "guide": "/demo/t-shirt-customizer",
+    "useCases": ["apparel", "merchandise", "print-on-demand"],
+    "features": ["print-area", "two-sided", "transparent-png", "pdf-export"]
+  },
   "keywords": [],
   "dependencies": {
     "mobx-react-lite": "^5.1.4",

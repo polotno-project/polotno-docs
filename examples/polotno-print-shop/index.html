@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Travel poster print shop</title>
+    <style>
+      body { margin: 0 }
+      :root {
+        --shop-columns: minmax(0, 1fr) clamp(320px, 32vw, 390px);
+        --shop-rows: minmax(0, 1fr);
+        --shop-gap: clamp(14px, 3vh, 26px);
+        --shop-padding: clamp(18px, 3vw, 36px);
+      }
+      @media (max-width: 660px) {
+        :root {
+          --shop-columns: minmax(0, 1fr);
+          --shop-rows: 48% minmax(0, 1fr);
+          --shop-gap: 12px;
+          --shop-padding: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/index.jsx"></script>
+  </body>
+</html>

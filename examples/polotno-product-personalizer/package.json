@@ -1,0 +1,44 @@
+{
+  "name": "@polotno-docs/polotno-product-personalizer",
+  "version": "1.0.0",
+  "description": "Publish a tote template as a merchant. Switch to the storefront as a shopper to personalize it and download print artwork and order data.",
+  "polotnoExample": {
+    "type": "application",
+    "sourceFiles": [
+      "package.json",
+      "README.md",
+      "index.html",
+      "vite.config.js",
+      "src/index.jsx",
+      "src/styles.css",
+      "src/template.js",
+      "src/tote.svg",
+      "src/wildflowers.svg"
+    ],
+    "guide": "/demo/product-personalizer",
+    "useCases": ["ecommerce", "merchandise", "personalization"],
+    "features": ["template-variables", "dynamic-form", "live-preview", "transparent-png", "order-json"]
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/dm-sans": "^5",
+    "@fontsource/dm-serif-display": "^5",
+    "@polotno/image-export": "^0.7.0",
+    "@polotno/schema": "^0.15.3",
+    "lucide-react": "^1.74.0",
+    "mobx-react-lite": "^5.1.4",
+    "polotno": "^4.27.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6",
+    "vite": "^8"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}

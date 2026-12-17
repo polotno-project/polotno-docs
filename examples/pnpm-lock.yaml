@@ -107,6 +107,7 @@ settings:
 
 overrides:
   vite: ^8
+  '@angular/build@18>vite': ~5.4.17
   '@napi-rs/canvas': ^1.2.1
 
 importers:
@@ -143,7 +144,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-advanced-sync-elements:
     dependencies:
@@ -168,7 +169,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-ai-design:
     dependencies:
@@ -193,7 +194,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-ai-image-tools:
     dependencies:
@@ -221,7 +222,7 @@ importers:
         version: 5.5.4
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-and-vue:
     dependencies:
@@ -298,16 +299,10 @@ importers:
         version: 0.2.1
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-angular:
     dependencies:
-      '@angular/animations':
-        specifier: ^18.0.0
-        version: 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))
-      '@angular/cdk':
-        specifier: ^18.0.0
-        version: 18.2.14(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
       '@angular/common':
         specifier: ^18.0.0
         version: 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
@@ -317,21 +312,9 @@ importers:
       '@angular/core':
         specifier: ^18.0.0
         version: 18.2.14(rxjs@7.8.1)(zone.js@0.14.10)
-      '@angular/forms':
-        specifier: ^18.0.0
-        version: 18.2.14(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(@angular/platform-browser@18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(rxjs@7.8.1)
-      '@angular/material':
-        specifier: ^18.0.0
-        version: 18.2.14(0581887de23ae5bb7ad1f11b16b07765)
       '@angular/platform-browser':
         specifier: ^18.0.0
         version: 18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))
-      '@angular/router':
-        specifier: ^18.2.7
-        version: 18.2.14(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(@angular/platform-browser@18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(rxjs@7.8.1)
-      mobx-angular:
-        specifier: ^4.8.0
-        version: 4.8.0(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(mobx@7.1.8)
       polotno:
         specifier: ^4.27.0
         version: 4.27.0(@napi-rs/canvas@1.2.1)(@types/react@19.2.17)(@types/sortablejs@1.15.9)(canvas@3.2.3)(linkedom@0.18.15(canvas@3.2.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.5.4)
@@ -344,19 +327,22 @@ importers:
       rxjs:
         specifier: 7.8.1
         version: 7.8.1
+      tslib:
+        specifier: ^2.8.1
+        version: 2.8.1
+      zone.js:
+        specifier: ~0.14.10
+        version: 0.14.10
     devDependencies:
       '@angular/build':
         specifier: ^18.0.1
-        version: 18.2.21(@angular/compiler-cli@18.2.14(@angular/compiler@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(supports-color@7.2.0)(typescript@5.5.4))(@types/node@25.5.0)(chokidar@3.6.0)(postcss@8.5.32)(supports-color@7.2.0)(terser@5.46.1)(typescript@5.5.4)
+        version: 18.2.21(@angular/compiler-cli@18.2.14(@angular/compiler@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(supports-color@7.2.0)(typescript@5.5.4))(@types/node@25.5.0)(chokidar@3.6.0)(lightningcss@1.33.0)(postcss@8.5.32)(supports-color@7.2.0)(terser@5.46.1)(typescript@5.5.4)
       '@angular/cli':
         specifier: ^18.0.0
         version: 18.2.21(bluebird@3.7.2)(chokidar@3.6.0)(supports-color@7.2.0)
       '@angular/compiler-cli':
         specifier: ^18.0.0
         version: 18.2.14(@angular/compiler@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(supports-color@7.2.0)(typescript@5.5.4)
-      '@types/react-dom':
-        specifier: ^19
-        version: 19.2.3(@types/react@19.2.17)
       typescript:
         specifier: ~5.5.0
         version: 5.5.4
@@ -378,7 +364,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-art-print:
     dependencies:
@@ -403,7 +389,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-audio:
     dependencies:
@@ -425,7 +411,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-background-sidepanel:
     dependencies:
@@ -444,7 +430,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-bar-codes:
     dependencies:
@@ -472,7 +458,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-book-cover-editor:
     dependencies:
@@ -494,7 +480,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-book-cover-wrap:
     dependencies:
@@ -519,7 +505,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-brand-kit:
     dependencies:
@@ -550,7 +536,38 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
+
+  polotno-brand-studio:
+    dependencies:
+      '@polotno/image-export':
+        specifier: ^0.7.0
+        version: 0.7.0(canvas@3.2.3)
+      idb-keyval:
+        specifier: ^6.2.2
+        version: 6.3.0
+      lucide-react:
+        specifier: ^1.72.0
+        version: 1.92.0(@types/react@19.2.17)(react@19.3.1)
+      mobx-react-lite:
+        specifier: ^5.1.4
+        version: 5.1.4(mobx@7.1.8)(react@19.3.1)
+      polotno:
+        specifier: ^4.27.0
+        version: 4.27.0(@napi-rs/canvas@1.2.1)(@types/react@19.2.17)(@types/sortablejs@1.15.9)(canvas@3.2.3)(linkedom@0.18.15(canvas@3.2.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.5.4)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@vitejs/plugin-react':
+        specifier: ^6
+        version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
+      vite:
+        specifier: ^8
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-callouts:
     dependencies:
@@ -578,7 +595,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-carousel-in-html:
     dependencies:
@@ -600,7 +617,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-charts:
     dependencies:
@@ -631,7 +648,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-cloud-render:
     dependencies:
@@ -647,7 +664,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-custom-element:
     dependencies:
@@ -672,7 +689,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-custom-side-panel:
     dependencies:
@@ -697,7 +714,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo:
     dependencies:
@@ -716,7 +733,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-apparel:
     dependencies:
@@ -738,7 +755,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-digital-signage:
     dependencies:
@@ -763,7 +780,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-image-editor:
     dependencies:
@@ -782,7 +799,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-jewelry:
     dependencies:
@@ -810,7 +827,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-lottie:
     dependencies:
@@ -832,7 +849,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-mood:
     dependencies:
@@ -857,7 +874,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-postcard:
     dependencies:
@@ -885,7 +902,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-room-visualizer:
     dependencies:
@@ -910,7 +927,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-social-media:
     dependencies:
@@ -935,7 +952,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-video-editor:
     dependencies:
@@ -957,7 +974,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-demo-vite:
     dependencies:
@@ -976,7 +993,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-design-validation:
     dependencies:
@@ -995,7 +1012,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-direct-mail:
     dependencies:
@@ -1032,7 +1049,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-element-locking:
     dependencies:
@@ -1054,7 +1071,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-elements-preview:
     dependencies:
@@ -1079,7 +1096,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-email-export:
     dependencies:
@@ -1113,7 +1130,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-event-badges:
     dependencies:
@@ -1138,7 +1155,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-frameworkless:
     dependencies:
@@ -1173,7 +1190,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-gelato-poster:
     dependencies:
@@ -1198,7 +1215,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-grid:
     dependencies:
@@ -1226,7 +1243,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-hidden-panel:
     dependencies:
@@ -1251,7 +1268,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-idml-import:
     dependencies:
@@ -1273,7 +1290,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-image-to-layers:
     dependencies:
@@ -1310,7 +1327,7 @@ importers:
         version: 5.5.4
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-links:
     dependencies:
@@ -1338,7 +1355,47 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
+
+  polotno-listing-campaigns:
+    dependencies:
+      '@fontsource/dm-sans':
+        specifier: ^5
+        version: 5.3.1
+      '@fontsource/dm-serif-display':
+        specifier: ^5
+        version: 5.3.1
+      '@polotno/image-export':
+        specifier: ^0.7.0
+        version: 0.7.0(canvas@3.2.3)
+      '@polotno/schema':
+        specifier: ^0.15.3
+        version: 0.15.3
+      jszip:
+        specifier: ^3.10.2
+        version: 3.10.2
+      lucide-react:
+        specifier: ^1.74.0
+        version: 1.92.0(@types/react@19.2.17)(react@19.3.1)
+      mobx-react-lite:
+        specifier: ^5.1.4
+        version: 5.1.4(mobx@7.1.8)(react@19.3.1)
+      polotno:
+        specifier: ^4.27.0
+        version: 4.27.0(@napi-rs/canvas@1.2.1)(@types/react@19.2.17)(@types/sortablejs@1.15.9)(canvas@3.2.3)(linkedom@0.18.15(canvas@3.2.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.5.4)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@vitejs/plugin-react':
+        specifier: ^6
+        version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
+      vite:
+        specifier: ^8
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-load-custom-images:
     dependencies:
@@ -1363,7 +1420,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-mobile:
     dependencies:
@@ -1382,7 +1439,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-nextjs:
     dependencies:
@@ -1450,7 +1507,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-overlay:
     dependencies:
@@ -1469,7 +1526,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-page-bleed:
     dependencies:
@@ -1491,7 +1548,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-page-name:
     dependencies:
@@ -1513,7 +1570,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-page-numbers:
     dependencies:
@@ -1532,7 +1589,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-pages-navigation:
     dependencies:
@@ -1554,7 +1611,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-pdf-import:
     dependencies:
@@ -1576,7 +1633,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-pexels:
     dependencies:
@@ -1601,7 +1658,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-pptx-export:
     dependencies:
@@ -1623,7 +1680,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-preflight:
     dependencies:
@@ -1651,7 +1708,44 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
+
+  polotno-print-shop:
+    dependencies:
+      '@fontsource/anton':
+        specifier: ^5
+        version: 5.3.1
+      '@fontsource/ibm-plex-mono':
+        specifier: ^5
+        version: 5.3.2
+      '@polotno/pdf-export':
+        specifier: ^0.22.0
+        version: 0.22.0(@types/node@25.5.0)(canvas@3.2.3)
+      '@polotno/schema':
+        specifier: ^0.15.3
+        version: 0.15.3
+      lucide-react:
+        specifier: ^1.74.0
+        version: 1.92.0(@types/react@19.2.17)(react@19.3.1)
+      mobx-react-lite:
+        specifier: ^5.1.4
+        version: 5.1.4(mobx@7.1.8)(react@19.3.1)
+      polotno:
+        specifier: ^4.27.0
+        version: 4.27.0(@napi-rs/canvas@1.2.1)(@types/react@19.2.17)(@types/sortablejs@1.15.9)(canvas@3.2.3)(linkedom@0.18.15(canvas@3.2.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.5.4)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@vitejs/plugin-react':
+        specifier: ^6
+        version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
+      vite:
+        specifier: ^8
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-prodigi-framed-print:
     dependencies:
@@ -1676,7 +1770,44 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
+
+  polotno-product-personalizer:
+    dependencies:
+      '@fontsource/dm-sans':
+        specifier: ^5
+        version: 5.3.1
+      '@fontsource/dm-serif-display':
+        specifier: ^5
+        version: 5.3.1
+      '@polotno/image-export':
+        specifier: ^0.7.0
+        version: 0.7.0(canvas@3.2.3)
+      '@polotno/schema':
+        specifier: ^0.15.3
+        version: 0.15.3
+      lucide-react:
+        specifier: ^1.74.0
+        version: 1.92.0(@types/react@19.2.17)(react@19.3.1)
+      mobx-react-lite:
+        specifier: ^5.1.4
+        version: 5.1.4(mobx@7.1.8)(react@19.3.1)
+      polotno:
+        specifier: ^4.27.0
+        version: 4.27.0(@napi-rs/canvas@1.2.1)(@types/react@19.2.17)(@types/sortablejs@1.15.9)(canvas@3.2.3)(linkedom@0.18.15(canvas@3.2.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.5.4)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@vitejs/plugin-react':
+        specifier: ^6
+        version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
+      vite:
+        specifier: ^8
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-programmatic-transform:
     dependencies:
@@ -1701,7 +1832,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-proof-approval:
     dependencies:
@@ -1726,7 +1857,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-psd-import:
     dependencies:
@@ -1748,7 +1879,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-qr-codes:
     dependencies:
@@ -1773,7 +1904,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-real-estate:
     dependencies:
@@ -1804,7 +1935,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-remove-side-panel:
     dependencies:
@@ -1823,7 +1954,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-resize-panel:
     dependencies:
@@ -1845,7 +1976,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-rich-text:
     dependencies:
@@ -1867,7 +1998,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-rotate-page:
     dependencies:
@@ -1886,7 +2017,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-rulers:
     dependencies:
@@ -1905,7 +2036,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-select-image-placeholder:
     dependencies:
@@ -1927,7 +2058,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-signature:
     dependencies:
@@ -1955,7 +2086,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-simple-t-shirt-demo:
     dependencies:
@@ -1974,7 +2105,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-spine-web-player:
     dependencies:
@@ -2002,7 +2133,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-sticker-cut-contour:
     dependencies:
@@ -2030,7 +2161,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-sup-sub:
     dependencies:
@@ -2055,7 +2186,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-svg-import:
     dependencies:
@@ -2077,7 +2208,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-svg-preview:
     dependencies:
@@ -2108,7 +2239,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-t-shirt:
     dependencies:
@@ -2130,7 +2261,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-t-shirt-minimal:
     dependencies:
@@ -2164,7 +2295,7 @@ importers:
         version: 5.5.4
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-table-via-svg:
     dependencies:
@@ -2195,7 +2326,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-templates-library:
     dependencies:
@@ -2220,7 +2351,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-text-overflow:
     dependencies:
@@ -2242,7 +2373,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-text-sizing:
     dependencies:
@@ -2267,7 +2398,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-theme:
     dependencies:
@@ -2289,7 +2420,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-toolbar-actions:
     dependencies:
@@ -2308,7 +2439,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-toolbar-overwrite:
     dependencies:
@@ -2330,7 +2461,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-tooltip:
     dependencies:
@@ -2352,7 +2483,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-upload-section:
     dependencies:
@@ -2374,7 +2505,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-variables:
     dependencies:
@@ -2399,7 +2530,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-vector-pdf-export:
     dependencies:
@@ -2424,7 +2555,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-vertical-text-resize:
     dependencies:
@@ -2443,7 +2574,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-video-export:
     dependencies:
@@ -2465,16 +2596,10 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-vue:
     dependencies:
-      mobx:
-        specifier: 7.1.8
-        version: 7.1.8
-      mobx-vue-lite:
-        specifier: ^0.4.3
-        version: 0.4.3(mobx@7.1.8)(vue@3.5.31(typescript@5.5.4))
       polotno:
         specifier: ^4.27.0
         version: 4.27.0(@napi-rs/canvas@1.2.1)(@types/react@19.2.17)(@types/sortablejs@1.15.9)(canvas@3.2.3)(linkedom@0.18.15(canvas@3.2.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.5.4)
@@ -2489,11 +2614,11 @@ importers:
         version: 3.5.31(typescript@5.5.4)
     devDependencies:
       '@vitejs/plugin-vue':
-        specifier: ^5.1.4
-        version: 5.2.4(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))(vue@3.5.31(typescript@5.5.4))
+        specifier: ^6.1.1
+        version: 6.1.1(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))(vue@3.5.31(typescript@5.5.4))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-watermark:
     dependencies:
@@ -2518,7 +2643,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   polotno-workspace-layout:
     dependencies:
@@ -2537,7 +2662,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))
       vite:
         specifier: ^8
-        version: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+        version: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
 packages:
 
@@ -2598,13 +2723,6 @@ packages:
       tailwindcss:
         optional: true
 
-  '@angular/cdk@18.2.14':
-    resolution: {integrity: sha512-vDyOh1lwjfVk9OqoroZAP8pf3xxKUvyl+TVR8nJxL4c5fOfUFkD7l94HaanqKSRwJcI2xiztuu92IVoHn8T33Q==}
-    peerDependencies:
-      '@angular/common': ^18.0.0 || ^19.0.0
-      '@angular/core': ^18.0.0 || ^19.0.0
-      rxjs: ^6.5.3 || ^7.4.0
-
   '@angular/cli@18.2.21':
     resolution: {integrity: sha512-efweY4p8awRTbHs+HKdg6s44hl7Y0gdVlXYi3HeY8Z5JDC0abbka0K6sA/MrV9AXvn/5ovxYbxiL3AsOApjTpg==}
     engines: {node: ^18.19.1 || ^20.11.1 || >=22.0.0, npm: ^6.11.0 || ^7.5.6 || >=8.0.0, yarn: '>= 1.13.0'}
@@ -2641,26 +2759,6 @@ packages:
       rxjs: ^6.5.3 || ^7.4.0
       zone.js: ~0.14.10
 
-  '@angular/forms@18.2.14':
-    resolution: {integrity: sha512-fZVwXctmBJa5VdopJae/T9MYKPXNd04+6j4k/6X819y+9fiyWLJt2QicSc5Rc+YD9mmhXag3xaljlrnotf9VGA==}
-    engines: {node: ^18.19.1 || ^20.11.1 || >=22.0.0}
-    peerDependencies:
-      '@angular/common': 18.2.14
-      '@angular/core': 18.2.14
-      '@angular/platform-browser': 18.2.14
-      rxjs: ^6.5.3 || ^7.4.0
-
-  '@angular/material@18.2.14':
-    resolution: {integrity: sha512-28pxzJP49Mymt664WnCtPkKeg7kXUsQKTKGf/Kl95rNTEdTJLbnlcc8wV0rT0yQNR7kXgpfBnG7h0ETLv/iu5Q==}
-    peerDependencies:
-      '@angular/animations': ^18.0.0 || ^19.0.0
-      '@angular/cdk': 18.2.14
-      '@angular/common': ^18.0.0 || ^19.0.0
-      '@angular/core': ^18.0.0 || ^19.0.0
-      '@angular/forms': ^18.0.0 || ^19.0.0
-      '@angular/platform-browser': ^18.0.0 || ^19.0.0
-      rxjs: ^6.5.3 || ^7.4.0
-
   '@angular/platform-browser@18.2.14':
     resolution: {integrity: sha512-W+JTxI25su3RiZVZT3Yrw6KNUCmOIy7OZIZ+612skPgYK2f2qil7VclnW1oCwG896h50cMJU/lnAfxZxefQgyQ==}
     engines: {node: ^18.19.1 || ^20.11.1 || >=22.0.0}
@@ -2671,15 +2769,6 @@ packages:
     peerDependenciesMeta:
       '@angular/animations':
         optional: true
-
-  '@angular/router@18.2.14':
-    resolution: {integrity: sha512-v/gweh8MBjjDfh1QssuyjISa+6SVVIvIZox7MaMs81RkaoVHwS9grDtPud1pTKHzms2KxSVpvwwyvkRJQplueg==}
-    engines: {node: ^18.19.1 || ^20.11.1 || >=22.0.0}
-    peerDependencies:
-      '@angular/common': 18.2.14
-      '@angular/core': 18.2.14
-      '@angular/platform-browser': 18.2.14
-      rxjs: ^6.5.3 || ^7.4.0
 
   '@babel/code-frame@7.29.0':
     resolution: {integrity: sha512-9NhCeYjq9+3uxgdtp20LSiJXJvN0FeCtNGpJxuMFZ1Kv3cWUNb6DOhJwUvcVCzKGR66cw4njwM6hrJLqgOwbcw==}
@@ -3291,16 +3380,34 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
+  '@esbuild/aix-ppc64@0.21.5':
+    resolution: {integrity: sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==}
+    engines: {node: '>=12'}
+    cpu: [ppc64]
+    os: [aix]
+
   '@esbuild/aix-ppc64@0.23.0':
     resolution: {integrity: sha512-3sG8Zwa5fMcA9bgqB8AfWPQ+HFke6uD3h1s3RIwUNK8EG7a4buxvuFTs3j1IMs2NXAk9F30C/FF4vxRgQCcmoQ==}
     engines: {node: '>=18'}
     cpu: [ppc64]
     os: [aix]
 
+  '@esbuild/android-arm64@0.21.5':
+    resolution: {integrity: sha512-c0uX9VAUBQ7dTDCjq+wdyGLowMdtR/GoC2U5IYk/7D1H1JYC0qseD7+11iMP2mRLN9RcCMRcjC4YMclCzGwS/A==}
+    engines: {node: '>=12'}
+    cpu: [arm64]
+    os: [android]
+
   '@esbuild/android-arm64@0.23.0':
     resolution: {integrity: sha512-EuHFUYkAVfU4qBdyivULuu03FhJO4IJN9PGuABGrFy4vUuzk91P2d+npxHcFdpUnfYKy0PuV+n6bKIpHOB3prQ==}
     engines: {node: '>=18'}
     cpu: [arm64]
+    os: [android]
+
+  '@esbuild/android-arm@0.21.5':
+    resolution: {integrity: sha512-vCPvzSjpPHEi1siZdlvAlsPxXl7WbOVUBBAowWug4rJHb68Ox8KualB+1ocNvT5fjv6wpkX6o/iEpbDrf68zcg==}
+    engines: {node: '>=12'}
+    cpu: [arm]
     os: [android]
 
   '@esbuild/android-arm@0.23.0':
@@ -3309,16 +3416,34 @@ packages:
     cpu: [arm]
     os: [android]
 
+  '@esbuild/android-x64@0.21.5':
+    resolution: {integrity: sha512-D7aPRUUNHRBwHxzxRvp856rjUHRFW1SdQATKXH2hqA0kAZb1hKmi02OpYRacl0TxIGz/ZmXWlbZgjwWYaCakTA==}
+    engines: {node: '>=12'}
+    cpu: [x64]
+    os: [android]
+
   '@esbuild/android-x64@0.23.0':
     resolution: {integrity: sha512-WRrmKidLoKDl56LsbBMhzTTBxrsVwTKdNbKDalbEZr0tcsBgCLbEtoNthOW6PX942YiYq8HzEnb4yWQMLQuipQ==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [android]
 
+  '@esbuild/darwin-arm64@0.21.5':
+    resolution: {integrity: sha512-DwqXqZyuk5AiWWf3UfLiRDJ5EDd49zg6O9wclZ7kUMv2WRFr4HKjXp/5t8JZ11QbQfUS6/cRCKGwYhtNAY88kQ==}
+    engines: {node: '>=12'}
+    cpu: [arm64]
+    os: [darwin]
+
   '@esbuild/darwin-arm64@0.23.0':
     resolution: {integrity: sha512-YLntie/IdS31H54Ogdn+v50NuoWF5BDkEUFpiOChVa9UnKpftgwzZRrI4J132ETIi+D8n6xh9IviFV3eXdxfow==}
     engines: {node: '>=18'}
     cpu: [arm64]
+    os: [darwin]
+
+  '@esbuild/darwin-x64@0.21.5':
+    resolution: {integrity: sha512-se/JjF8NlmKVG4kNIuyWMV/22ZaerB+qaSi5MdrXtd6R08kvs2qCN4C09miupktDitvh8jRFflwGFBQcxZRjbw==}
+    engines: {node: '>=12'}
+    cpu: [x64]
     os: [darwin]
 
   '@esbuild/darwin-x64@0.23.0':
@@ -3327,10 +3452,22 @@ packages:
     cpu: [x64]
     os: [darwin]
 
+  '@esbuild/freebsd-arm64@0.21.5':
+    resolution: {integrity: sha512-5JcRxxRDUJLX8JXp/wcBCy3pENnCgBR9bN6JsY4OmhfUtIHe3ZW0mawA7+RDAcMLrMIZaf03NlQiX9DGyB8h4g==}
+    engines: {node: '>=12'}
+    cpu: [arm64]
+    os: [freebsd]
+
   '@esbuild/freebsd-arm64@0.23.0':
     resolution: {integrity: sha512-0muYWCng5vqaxobq6LB3YNtevDFSAZGlgtLoAc81PjUfiFz36n4KMpwhtAd4he8ToSI3TGyuhyx5xmiWNYZFyw==}
     engines: {node: '>=18'}
     cpu: [arm64]
+    os: [freebsd]
+
+  '@esbuild/freebsd-x64@0.21.5':
+    resolution: {integrity: sha512-J95kNBj1zkbMXtHVH29bBriQygMXqoVQOQYA+ISs0/2l3T9/kj42ow2mpqerRBxDJnmkUDCaQT/dfNXWX/ZZCQ==}
+    engines: {node: '>=12'}
+    cpu: [x64]
     os: [freebsd]
 
   '@esbuild/freebsd-x64@0.23.0':
@@ -3339,10 +3476,22 @@ packages:
     cpu: [x64]
     os: [freebsd]
 
+  '@esbuild/linux-arm64@0.21.5':
+    resolution: {integrity: sha512-ibKvmyYzKsBeX8d8I7MH/TMfWDXBF3db4qM6sy+7re0YXya+K1cem3on9XgdT2EQGMu4hQyZhan7TeQ8XkGp4Q==}
+    engines: {node: '>=12'}
+    cpu: [arm64]
+    os: [linux]
+
   '@esbuild/linux-arm64@0.23.0':
     resolution: {integrity: sha512-j1t5iG8jE7BhonbsEg5d9qOYcVZv/Rv6tghaXM/Ug9xahM0nX/H2gfu6X6z11QRTMT6+aywOMA8TDkhPo8aCGw==}
     engines: {node: '>=18'}
     cpu: [arm64]
+    os: [linux]
+
+  '@esbuild/linux-arm@0.21.5':
+    resolution: {integrity: sha512-bPb5AHZtbeNGjCKVZ9UGqGwo8EUu4cLq68E95A53KlxAPRmUyYv2D6F0uUI65XisGOL1hBP5mTronbgo+0bFcA==}
+    engines: {node: '>=12'}
+    cpu: [arm]
     os: [linux]
 
   '@esbuild/linux-arm@0.23.0':
@@ -3351,10 +3500,22 @@ packages:
     cpu: [arm]
     os: [linux]
 
+  '@esbuild/linux-ia32@0.21.5':
+    resolution: {integrity: sha512-YvjXDqLRqPDl2dvRODYmmhz4rPeVKYvppfGYKSNGdyZkA01046pLWyRKKI3ax8fbJoK5QbxblURkwK/MWY18Tg==}
+    engines: {node: '>=12'}
+    cpu: [ia32]
+    os: [linux]
+
   '@esbuild/linux-ia32@0.23.0':
     resolution: {integrity: sha512-P7O5Tkh2NbgIm2R6x1zGJJsnacDzTFcRWZyTTMgFdVit6E98LTxO+v8LCCLWRvPrjdzXHx9FEOA8oAZPyApWUA==}
     engines: {node: '>=18'}
     cpu: [ia32]
+    os: [linux]
+
+  '@esbuild/linux-loong64@0.21.5':
+    resolution: {integrity: sha512-uHf1BmMG8qEvzdrzAqg2SIG/02+4/DHB6a9Kbya0XDvwDEKCoC8ZRWI5JJvNdUjtciBGFQ5PuBlpEOXQj+JQSg==}
+    engines: {node: '>=12'}
+    cpu: [loong64]
     os: [linux]
 
   '@esbuild/linux-loong64@0.23.0':
@@ -3363,10 +3524,22 @@ packages:
     cpu: [loong64]
     os: [linux]
 
+  '@esbuild/linux-mips64el@0.21.5':
+    resolution: {integrity: sha512-IajOmO+KJK23bj52dFSNCMsz1QP1DqM6cwLUv3W1QwyxkyIWecfafnI555fvSGqEKwjMXVLokcV5ygHW5b3Jbg==}
+    engines: {node: '>=12'}
+    cpu: [mips64el]
+    os: [linux]
+
   '@esbuild/linux-mips64el@0.23.0':
     resolution: {integrity: sha512-J9rflLtqdYrxHv2FqXE2i1ELgNjT+JFURt/uDMoPQLcjWQA5wDKgQA4t/dTqGa88ZVECKaD0TctwsUfHbVoi4w==}
     engines: {node: '>=18'}
     cpu: [mips64el]
+    os: [linux]
+
+  '@esbuild/linux-ppc64@0.21.5':
+    resolution: {integrity: sha512-1hHV/Z4OEfMwpLO8rp7CvlhBDnjsC3CttJXIhBi+5Aj5r+MBvy4egg7wCbe//hSsT+RvDAG7s81tAvpL2XAE4w==}
+    engines: {node: '>=12'}
+    cpu: [ppc64]
     os: [linux]
 
   '@esbuild/linux-ppc64@0.23.0':
@@ -3375,10 +3548,22 @@ packages:
     cpu: [ppc64]
     os: [linux]
 
+  '@esbuild/linux-riscv64@0.21.5':
+    resolution: {integrity: sha512-2HdXDMd9GMgTGrPWnJzP2ALSokE/0O5HhTUvWIbD3YdjME8JwvSCnNGBnTThKGEB91OZhzrJ4qIIxk/SBmyDDA==}
+    engines: {node: '>=12'}
+    cpu: [riscv64]
+    os: [linux]
+
   '@esbuild/linux-riscv64@0.23.0':
     resolution: {integrity: sha512-HEtaN7Y5UB4tZPeQmgz/UhzoEyYftbMXrBCUjINGjh3uil+rB/QzzpMshz3cNUxqXN7Vr93zzVtpIDL99t9aRw==}
     engines: {node: '>=18'}
     cpu: [riscv64]
+    os: [linux]
+
+  '@esbuild/linux-s390x@0.21.5':
+    resolution: {integrity: sha512-zus5sxzqBJD3eXxwvjN1yQkRepANgxE9lgOW2qLnmr8ikMTphkjgXu1HR01K4FJg8h1kEEDAqDcZQtbrRnB41A==}
+    engines: {node: '>=12'}
+    cpu: [s390x]
     os: [linux]
 
   '@esbuild/linux-s390x@0.23.0':
@@ -3387,11 +3572,23 @@ packages:
     cpu: [s390x]
     os: [linux]
 
+  '@esbuild/linux-x64@0.21.5':
+    resolution: {integrity: sha512-1rYdTpyv03iycF1+BhzrzQJCdOuAOtaqHTWJZCWvijKD2N5Xu0TtVC8/+1faWqcP9iBCWOmjmhoH94dH82BxPQ==}
+    engines: {node: '>=12'}
+    cpu: [x64]
+    os: [linux]
+
   '@esbuild/linux-x64@0.23.0':
     resolution: {integrity: sha512-a3pMQhUEJkITgAw6e0bWA+F+vFtCciMjW/LPtoj99MhVt+Mfb6bbL9hu2wmTZgNd994qTAEw+U/r6k3qHWWaOQ==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
+
+  '@esbuild/netbsd-x64@0.21.5':
+    resolution: {integrity: sha512-Woi2MXzXjMULccIwMnLciyZH4nCIMpWQAs049KEeMvOcNADVxo0UBIQPfSmxB3CWKedngg7sWZdLvLczpe0tLg==}
+    engines: {node: '>=12'}
+    cpu: [x64]
+    os: [netbsd]
 
   '@esbuild/netbsd-x64@0.23.0':
     resolution: {integrity: sha512-cRK+YDem7lFTs2Q5nEv/HHc4LnrfBCbH5+JHu6wm2eP+d8OZNoSMYgPZJq78vqQ9g+9+nMuIsAO7skzphRXHyw==}
@@ -3405,11 +3602,23 @@ packages:
     cpu: [arm64]
     os: [openbsd]
 
+  '@esbuild/openbsd-x64@0.21.5':
+    resolution: {integrity: sha512-HLNNw99xsvx12lFBUwoT8EVCsSvRNDVxNpjZ7bPn947b8gJPzeHWyNVhFsaerc0n3TsbOINvRP2byTZ5LKezow==}
+    engines: {node: '>=12'}
+    cpu: [x64]
+    os: [openbsd]
+
   '@esbuild/openbsd-x64@0.23.0':
     resolution: {integrity: sha512-6p3nHpby0DM/v15IFKMjAaayFhqnXV52aEmv1whZHX56pdkK+MEaLoQWj+H42ssFarP1PcomVhbsR4pkz09qBg==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [openbsd]
+
+  '@esbuild/sunos-x64@0.21.5':
+    resolution: {integrity: sha512-6+gjmFpfy0BHU5Tpptkuh8+uw3mnrvgs+dSPQXQOv3ekbordwnzTVEb4qnIvQcYXq6gzkyTnoZ9dZG+D4garKg==}
+    engines: {node: '>=12'}
+    cpu: [x64]
+    os: [sunos]
 
   '@esbuild/sunos-x64@0.23.0':
     resolution: {integrity: sha512-BFelBGfrBwk6LVrmFzCq1u1dZbG4zy/Kp93w2+y83Q5UGYF1d8sCzeLI9NXjKyujjBBniQa8R8PzLFAUrSM9OA==}
@@ -3417,16 +3626,34 @@ packages:
     cpu: [x64]
     os: [sunos]
 
+  '@esbuild/win32-arm64@0.21.5':
+    resolution: {integrity: sha512-Z0gOTd75VvXqyq7nsl93zwahcTROgqvuAcYDUr+vOv8uHhNSKROyU961kgtCD1e95IqPKSQKH7tBTslnS3tA8A==}
+    engines: {node: '>=12'}
+    cpu: [arm64]
+    os: [win32]
+
   '@esbuild/win32-arm64@0.23.0':
     resolution: {integrity: sha512-lY6AC8p4Cnb7xYHuIxQ6iYPe6MfO2CC43XXKo9nBXDb35krYt7KGhQnOkRGar5psxYkircpCqfbNDB4uJbS2jQ==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [win32]
 
+  '@esbuild/win32-ia32@0.21.5':
+    resolution: {integrity: sha512-SWXFF1CL2RVNMaVs+BBClwtfZSvDgtL//G/smwAc5oVK/UPu2Gu9tIaRgFmYFFKrmg3SyAjSrElf0TiJ1v8fYA==}
+    engines: {node: '>=12'}
+    cpu: [ia32]
+    os: [win32]
+
   '@esbuild/win32-ia32@0.23.0':
     resolution: {integrity: sha512-7L1bHlOTcO4ByvI7OXVI5pNN6HSu6pUQq9yodga8izeuB1KcT2UkHaH6118QJwopExPn0rMHIseCTx1CRo/uNA==}
     engines: {node: '>=18'}
     cpu: [ia32]
+    os: [win32]
+
+  '@esbuild/win32-x64@0.21.5':
+    resolution: {integrity: sha512-tQd/1efJuzPC6rCFwEvLtci/xNFcTZknmXs98FYDfGE4wP9ClFV98nyKrzJKVPMhdDnjzLhdUyMX4PsQAPjwIw==}
+    engines: {node: '>=12'}
+    cpu: [x64]
     os: [win32]
 
   '@esbuild/win32-x64@0.23.0':
@@ -3449,6 +3676,18 @@ packages:
 
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
+
+  '@fontsource/anton@5.3.1':
+    resolution: {integrity: sha512-pwBxmiujC534yqy9tn2AXtBTavn9tXFADurVOSJmcu6W3QFTNr4A9r+u/BP50dJBDljkByH+neXr7ISteKt0Fg==}
+
+  '@fontsource/dm-sans@5.3.1':
+    resolution: {integrity: sha512-qe5M3z4+aqz7XsfqUCCNnLDnjb1K/NbejQMdgtEECgT2skQLzFpStZrJFPkNRUoNhZaejt6xba57uA+FRyEzJg==}
+
+  '@fontsource/dm-serif-display@5.3.1':
+    resolution: {integrity: sha512-+Vq8Hb+npY4D/b2kgYMCBFuaMYHM0zfZy/rAdZ032qbt/RHCuvXfEYVbyF7OgK3oq2WaO5ZPf6lnxZUahZnG0w==}
+
+  '@fontsource/ibm-plex-mono@5.3.2':
+    resolution: {integrity: sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==}
 
   '@handsontable/pikaday@1.0.0':
     resolution: {integrity: sha512-1VN6N38t5/DcjJ7y7XUYrDx1LuzvvzlrFdBdMG90Qo1xc8+LXHqbWbsTEm5Ec5gXTEbDEO53vUT35R+2COmOyg==}
@@ -4644,6 +4883,9 @@ packages:
   '@rolldown/pluginutils@1.1.0':
     resolution: {integrity: sha512-K+NU2HDCEem4sClgHH4ZZXwdJeNFkJo+hRk479DIwdIviAPN2hFJH1KHHwg8CxHQXvi0M5XY4deTXINfIiSG6w==}
 
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
+
   '@rollup/rollup-android-arm-eabi@4.22.4':
     resolution: {integrity: sha512-Fxamp4aEZnfPOcGA8KSNEohV8hX7zVHOemC8jVBoBUHu5zpJK/Eu3uJwt6BMgy9fkvzxDaurgj96F/NiLukF2w==}
     cpu: [arm]
@@ -4932,9 +5174,6 @@ packages:
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
 
-  '@types/web-bluetooth@0.0.20':
-    resolution: {integrity: sha512-g9gZnnXVq7gM7v3tJCWV/qw7w+KeOlSHAhgF9RytFyifW6AF61hdT2ucrYhPq9hLs5JIryeupHV3qGk95dH9ow==}
-
   '@types/wrap-ansi@3.0.0':
     resolution: {integrity: sha512-ltIpx+kM7g/MLRZfkbL7EsCEjfzCcScLpkg37eXEtx5kmrAKBkTJwd1GIAjDSL8wTpM6Hzn5YO4pSb91BEwu1g==}
 
@@ -4967,12 +5206,12 @@ packages:
       vite: ^8
       vue: ^3.2.25
 
-  '@vitejs/plugin-vue@5.2.4':
-    resolution: {integrity: sha512-7Yx/SXSOcQq5HiiV3orevHUFn+pmMB4cgbEkDYgnkUWb0WfeQ/wa2yFv6D5ICiCQOVpjA7vYDXrC7AGO8yjDHA==}
-    engines: {node: ^18.0.0 || >=20.0.0}
+  '@vitejs/plugin-vue@6.1.1':
+    resolution: {integrity: sha512-ESHe2nVa454xILK3YHLF0NCbtk6CMib3VdxAcGuyis1P6amD5WtTxkPXrQc6s6NtGzqz/Nf9aNA22wJJA8rK7g==}
+    engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^8
-      vue: ^3.2.25
+      vue: ^3.2.25 || ^3.6.0-rc.15
 
   '@vue/babel-helper-vue-jsx-merge-props@1.4.0':
     resolution: {integrity: sha512-JkqXfCkUDp4PIlFdDQ0TdXoIejMtTHP67/pvxlgeY+u5k3LEdKuWZ3LK6xkxo52uDoABIVyRwqVkfLQJhk7VBA==}
@@ -5143,15 +5382,6 @@ packages:
 
   '@vue/web-component-wrapper@1.3.0':
     resolution: {integrity: sha512-Iu8Tbg3f+emIIMmI2ycSI8QcEuAUgPTgHwesDU1eKMLE4YC/c/sFbGc70QgMq31ijRftV0R7vCm9co6rldCeOA==}
-
-  '@vueuse/core@10.7.2':
-    resolution: {integrity: sha512-AOyAL2rK0By62Hm+iqQn6Rbu8bfmbgaIMXcE3TSr7BdQ42wnSFlwIdPjInO62onYsEMK/yDMU8C6oGfDAtZ2qQ==}
-
-  '@vueuse/metadata@10.7.2':
-    resolution: {integrity: sha512-kCWPb4J2KGrwLtn1eJwaJD742u1k5h6v/St5wFe8Quih90+k2a0JP8BS4Zp34XUuJqS2AxFYMb1wjUL8HfhWsQ==}
-
-  '@vueuse/shared@10.7.2':
-    resolution: {integrity: sha512-qFbXoxS44pi2FkgFjPvF4h7c9oMDutpyBdcJdMYIMg9XyXli2meFMuaKn+UMgsClo//Th6+beeCgqweT/79BVA==}
 
   '@webassemblyjs/ast@1.9.0':
     resolution: {integrity: sha512-C6wW5L+b7ogSDVqymbkkvuW9kruN//YisMED04xzeBBqjHa2FYnmvOlS6Xj68xWQRgWvI9cIglsjFowH/RJyEA==}
@@ -6751,6 +6981,11 @@ packages:
     resolution: {integrity: sha512-w+5mJ3GuFL+NjVtJlvydShqE1eN3h3PbI7/5LAsYJP/2qtuMXjfL2LpHSRqo4b4eSF5K/DH1JXKUAHSB2UW50g==}
     engines: {node: '>= 0.4'}
 
+  esbuild@0.21.5:
+    resolution: {integrity: sha512-mg3OPMV4hXywwpoDxu3Qda5xCKQi+vCTZq8S9J/EpkhB2HzKXq4SNFZE3+NK93JYxc8VMSep+lOUSC/RVKaBqw==}
+    engines: {node: '>=12'}
+    hasBin: true
+
   esbuild@0.23.0:
     resolution: {integrity: sha512-1lvV17H2bMYda/WaFb2jLPeHU3zml2k4/yagNMG8Q/YtfMjCwEUZa2eXXMgZTVSL5q1n4H7sQ0X6CdJDqqeCFA==}
     engines: {node: '>=18'}
@@ -7499,6 +7734,9 @@ packages:
   icss-utils@4.1.1:
     resolution: {integrity: sha512-4aFq7wvWyMHKgxsH8QQtGpvbASCf+eM3wPRLI6R+MgAnTCZ6STYsRvttLvRWK0Nfif5piF394St3HeJDaljGPA==}
     engines: {node: '>= 6'}
+
+  idb-keyval@6.3.0:
+    resolution: {integrity: sha512-um+2dgAWmYsu615EXpWVwSmapJhON0G43t3Ka/EVaohzPQXSMqKEqeDK/oIW3Ow+BXaF2PvSc+oBTFp793A5Ow==}
 
   ieee754@1.2.1:
     resolution: {integrity: sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==}
@@ -8453,13 +8691,6 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  mobx-angular@4.8.0:
-    resolution: {integrity: sha512-9MXq8ykgBzjMwKgVw6Df4dW6hiTlr9yZA8x26APeIcZgmFYhf9rmufKyrObiqNMP0SngIgeJElf8Gk1oBtKalw==}
-    peerDependencies:
-      '@angular/common': '>=11.1.1'
-      '@angular/core': '>=11.1.1'
-      mobx: '>=2'
-
   mobx-react-lite@5.1.4:
     resolution: {integrity: sha512-05czVT1a+xN/ngy1zxhKH5dhXh3F/9ER6Ioh2ysZYzIm/mPDXWVj8AkiPsjnXtDYLNdn/etxCB0cX2bRZGOKsw==}
     peerDependencies:
@@ -8470,12 +8701,6 @@ packages:
     resolution: {integrity: sha512-G7si419Kv6vxLJ2O3W3RzNsR3oInIXnvjMjfTNjqekEcLlV56D+v1dYxxK7pUxczlxBHdFBe4+9Mp8lOsQcvwg==}
     peerDependencies:
       mobx: ^7.0.0
-
-  mobx-vue-lite@0.4.3:
-    resolution: {integrity: sha512-eTFd+Mpadl/w2EO2lik6Opax5kF4aHJTcRFKOLu+29oaUJBGZyP1z5gCQo9YzxkHlyytRNPny60NPJrbHRa70g==}
-    peerDependencies:
-      mobx: ^6.1.0
-      vue: ^3.2.0
 
   mobx-vue@2.0.11:
     resolution: {integrity: sha512-k9LnhbpCubTWxEfUJMW2aqbnlZ11Pqlf05YM0lfHabGpQNJ7CY4D/cTrWfvXDRfnm2gb8BnbB9wtLdgmB9EfGg==}
@@ -10721,6 +10946,37 @@ packages:
     resolution: {integrity: sha512-ZZKSmDAEFOijERBLkmYfJ+vmk3w+7hOLYDNkRCuRuMJGEmqYNCNLyBBFwWKVMhfwaEF3WOd0Zlw86U/WC/+nYw==}
     engines: {'0': node >=0.6.0}
 
+  vite@5.4.21:
+    resolution: {integrity: sha512-o5a9xKjbtuhY6Bi5S3+HvbRERmouabWbyUcpXXUA1u+GNUKoROi9byOJ8M0nHbHYHkYICiMlqxkg1KkYmm25Sw==}
+    engines: {node: ^18.0.0 || >=20.0.0}
+    hasBin: true
+    peerDependencies:
+      '@types/node': ^18.0.0 || >=20.0.0
+      less: '*'
+      lightningcss: ^1.21.0
+      sass: '*'
+      sass-embedded: '*'
+      stylus: '*'
+      sugarss: '*'
+      terser: ^5.4.0
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+      less:
+        optional: true
+      lightningcss:
+        optional: true
+      sass:
+        optional: true
+      sass-embedded:
+        optional: true
+      stylus:
+        optional: true
+      sugarss:
+        optional: true
+      terser:
+        optional: true
+
   vite@8.3.8:
     resolution: {integrity: sha512-LzOn3h9rG/0vhLdXrV4yJ4QFA9eEoqCl+Yx+kGJd7aB9w6nfNgVHKSYwLPZUHrz4ZGa+t+kXjV9itvcHDLQouA==}
     engines: {node: ^20.19.0 || >=22.12.0}
@@ -10769,17 +11025,6 @@ packages:
 
   vm-browserify@1.1.2:
     resolution: {integrity: sha512-2ham8XPWTONajOR0ohOKOHXkm3+gaBmGut3SRuu75xLd/RRaY6vqgh8NBYYk7+RW3u5AtzPQZG8F10LHkl0lAQ==}
-
-  vue-demi@0.14.10:
-    resolution: {integrity: sha512-nMZBOwuzabUO0nLgIcc6rycZEebF6eeUfaiQx9+WSk8e29IbLvPU9feI6tqW4kTo3hvoYAJkMh8n8D0fuISphg==}
-    engines: {node: '>=12'}
-    hasBin: true
-    peerDependencies:
-      '@vue/composition-api': ^1.0.0-rc.1
-      vue: ^3.0.0-0 || ^2.6.0
-    peerDependenciesMeta:
-      '@vue/composition-api':
-        optional: true
 
   vue-eslint-parser@7.11.0:
     resolution: {integrity: sha512-qh3VhDLeh773wjgNTl7ss0VejY9bMMa0GoDG2fQVyDzRFdiU3L7fw74tWZDHNQXdZqxO3EveQroa9ct39D2nqg==}
@@ -11131,8 +11376,9 @@ snapshots:
     dependencies:
       '@angular/core': 18.2.14(rxjs@7.8.1)(zone.js@0.14.10)
       tslib: 2.8.1
+    optional: true
 
-  '@angular/build@18.2.21(@angular/compiler-cli@18.2.14(@angular/compiler@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(supports-color@7.2.0)(typescript@5.5.4))(@types/node@25.5.0)(chokidar@3.6.0)(postcss@8.5.32)(supports-color@7.2.0)(terser@5.46.1)(typescript@5.5.4)':
+  '@angular/build@18.2.21(@angular/compiler-cli@18.2.14(@angular/compiler@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(supports-color@7.2.0)(typescript@5.5.4))(@types/node@25.5.0)(chokidar@3.6.0)(lightningcss@1.33.0)(postcss@8.5.32)(supports-color@7.2.0)(terser@5.46.1)(typescript@5.5.4)':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@angular-devkit/architect': 0.1802.21(chokidar@3.6.0)
@@ -11142,7 +11388,7 @@ snapshots:
       '@babel/helper-split-export-declaration': 7.24.7
       '@babel/plugin-syntax-import-attributes': 7.24.7(@babel/core@7.25.2(supports-color@7.2.0))
       '@inquirer/confirm': 3.1.22
-      '@vitejs/plugin-basic-ssl': 1.1.0(vite@8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1))
+      '@vitejs/plugin-basic-ssl': 1.1.0(vite@5.4.21(@types/node@25.5.0)(lightningcss@1.33.0)(sass@1.77.6)(terser@5.46.1))
       browserslist: 4.28.2
       critters: 0.0.24
       esbuild: 0.23.0
@@ -11160,31 +11406,19 @@ snapshots:
       semver: 7.6.3
       tslib: 2.8.1
       typescript: 5.5.4
-      vite: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+      vite: 5.4.21(@types/node@25.5.0)(lightningcss@1.33.0)(sass@1.77.6)(terser@5.46.1)
       watchpack: 2.4.1
     optionalDependencies:
       postcss: 8.5.32
     transitivePeerDependencies:
       - '@types/node'
-      - '@vitejs/devtools'
       - chokidar
-      - jiti
+      - lightningcss
       - sass-embedded
       - stylus
       - sugarss
       - supports-color
       - terser
-      - tsx
-      - yaml
-
-  '@angular/cdk@18.2.14(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)':
-    dependencies:
-      '@angular/common': 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
-      '@angular/core': 18.2.14(rxjs@7.8.1)(zone.js@0.14.10)
-      rxjs: 7.8.1
-      tslib: 2.8.1
-    optionalDependencies:
-      parse5: 7.3.0
 
   '@angular/cli@18.2.21(bluebird@3.7.2)(chokidar@3.6.0)(supports-color@7.2.0)':
     dependencies:
@@ -11243,25 +11477,6 @@ snapshots:
       tslib: 2.8.1
       zone.js: 0.14.10
 
-  '@angular/forms@18.2.14(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(@angular/platform-browser@18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(rxjs@7.8.1)':
-    dependencies:
-      '@angular/common': 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
-      '@angular/core': 18.2.14(rxjs@7.8.1)(zone.js@0.14.10)
-      '@angular/platform-browser': 18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))
-      rxjs: 7.8.1
-      tslib: 2.8.1
-
-  '@angular/material@18.2.14(0581887de23ae5bb7ad1f11b16b07765)':
-    dependencies:
-      '@angular/animations': 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))
-      '@angular/cdk': 18.2.14(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
-      '@angular/common': 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
-      '@angular/core': 18.2.14(rxjs@7.8.1)(zone.js@0.14.10)
-      '@angular/forms': 18.2.14(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(@angular/platform-browser@18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(rxjs@7.8.1)
-      '@angular/platform-browser': 18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))
-      rxjs: 7.8.1
-      tslib: 2.8.1
-
   '@angular/platform-browser@18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))':
     dependencies:
       '@angular/common': 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
@@ -11269,14 +11484,6 @@ snapshots:
       tslib: 2.8.1
     optionalDependencies:
       '@angular/animations': 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))
-
-  '@angular/router@18.2.14(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(@angular/platform-browser@18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(rxjs@7.8.1)':
-    dependencies:
-      '@angular/common': 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
-      '@angular/core': 18.2.14(rxjs@7.8.1)(zone.js@0.14.10)
-      '@angular/platform-browser': 18.2.14(@angular/animations@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10)))(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))
-      rxjs: 7.8.1
-      tslib: 2.8.1
 
   '@babel/code-frame@7.29.0':
     dependencies:
@@ -12698,55 +12905,109 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
+  '@esbuild/aix-ppc64@0.21.5':
+    optional: true
+
   '@esbuild/aix-ppc64@0.23.0':
+    optional: true
+
+  '@esbuild/android-arm64@0.21.5':
     optional: true
 
   '@esbuild/android-arm64@0.23.0':
     optional: true
 
+  '@esbuild/android-arm@0.21.5':
+    optional: true
+
   '@esbuild/android-arm@0.23.0':
+    optional: true
+
+  '@esbuild/android-x64@0.21.5':
     optional: true
 
   '@esbuild/android-x64@0.23.0':
     optional: true
 
+  '@esbuild/darwin-arm64@0.21.5':
+    optional: true
+
   '@esbuild/darwin-arm64@0.23.0':
+    optional: true
+
+  '@esbuild/darwin-x64@0.21.5':
     optional: true
 
   '@esbuild/darwin-x64@0.23.0':
     optional: true
 
+  '@esbuild/freebsd-arm64@0.21.5':
+    optional: true
+
   '@esbuild/freebsd-arm64@0.23.0':
+    optional: true
+
+  '@esbuild/freebsd-x64@0.21.5':
     optional: true
 
   '@esbuild/freebsd-x64@0.23.0':
     optional: true
 
+  '@esbuild/linux-arm64@0.21.5':
+    optional: true
+
   '@esbuild/linux-arm64@0.23.0':
+    optional: true
+
+  '@esbuild/linux-arm@0.21.5':
     optional: true
 
   '@esbuild/linux-arm@0.23.0':
     optional: true
 
+  '@esbuild/linux-ia32@0.21.5':
+    optional: true
+
   '@esbuild/linux-ia32@0.23.0':
+    optional: true
+
+  '@esbuild/linux-loong64@0.21.5':
     optional: true
 
   '@esbuild/linux-loong64@0.23.0':
     optional: true
 
+  '@esbuild/linux-mips64el@0.21.5':
+    optional: true
+
   '@esbuild/linux-mips64el@0.23.0':
+    optional: true
+
+  '@esbuild/linux-ppc64@0.21.5':
     optional: true
 
   '@esbuild/linux-ppc64@0.23.0':
     optional: true
 
+  '@esbuild/linux-riscv64@0.21.5':
+    optional: true
+
   '@esbuild/linux-riscv64@0.23.0':
+    optional: true
+
+  '@esbuild/linux-s390x@0.21.5':
     optional: true
 
   '@esbuild/linux-s390x@0.23.0':
     optional: true
 
+  '@esbuild/linux-x64@0.21.5':
+    optional: true
+
   '@esbuild/linux-x64@0.23.0':
+    optional: true
+
+  '@esbuild/netbsd-x64@0.21.5':
     optional: true
 
   '@esbuild/netbsd-x64@0.23.0':
@@ -12755,16 +13016,31 @@ snapshots:
   '@esbuild/openbsd-arm64@0.23.0':
     optional: true
 
+  '@esbuild/openbsd-x64@0.21.5':
+    optional: true
+
   '@esbuild/openbsd-x64@0.23.0':
+    optional: true
+
+  '@esbuild/sunos-x64@0.21.5':
     optional: true
 
   '@esbuild/sunos-x64@0.23.0':
     optional: true
 
+  '@esbuild/win32-arm64@0.21.5':
+    optional: true
+
   '@esbuild/win32-arm64@0.23.0':
     optional: true
 
+  '@esbuild/win32-ia32@0.21.5':
+    optional: true
+
   '@esbuild/win32-ia32@0.23.0':
+    optional: true
+
+  '@esbuild/win32-x64@0.21.5':
     optional: true
 
   '@esbuild/win32-x64@0.23.0':
@@ -12786,6 +13062,14 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
 
   '@floating-ui/utils@0.2.12': {}
+
+  '@fontsource/anton@5.3.1': {}
+
+  '@fontsource/dm-sans@5.3.1': {}
+
+  '@fontsource/dm-serif-display@5.3.1': {}
+
+  '@fontsource/ibm-plex-mono@5.3.2': {}
 
   '@handsontable/pikaday@1.0.0': {}
 
@@ -14204,6 +14488,8 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.0': {}
 
+  '@rolldown/pluginutils@1.1.2': {}
+
   '@rollup/rollup-android-arm-eabi@4.22.4':
     optional: true
 
@@ -14433,27 +14719,26 @@ snapshots:
   '@types/trusted-types@2.0.7':
     optional: true
 
-  '@types/web-bluetooth@0.0.20': {}
-
   '@types/wrap-ansi@3.0.0': {}
 
-  '@vitejs/plugin-basic-ssl@1.1.0(vite@8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1))':
+  '@vitejs/plugin-basic-ssl@1.1.0(vite@5.4.21(@types/node@25.5.0)(lightningcss@1.33.0)(sass@1.77.6)(terser@5.46.1))':
     dependencies:
-      vite: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+      vite: 5.4.21(@types/node@25.5.0)(lightningcss@1.33.0)(sass@1.77.6)(terser@5.46.1)
 
   '@vitejs/plugin-react@6.3.0(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))':
     dependencies:
       '@rolldown/pluginutils': 1.1.0
-      vite: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+      vite: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
 
   '@vitejs/plugin-vue@4.6.2(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))(vue@3.5.31(typescript@5.5.4))':
     dependencies:
-      vite: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+      vite: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
       vue: 3.5.31(typescript@5.5.4)
 
-  '@vitejs/plugin-vue@5.2.4(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))(vue@3.5.31(typescript@5.5.4))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1))(vue@3.5.31(typescript@5.5.4))':
     dependencies:
-      vite: 8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1)
+      '@rolldown/pluginutils': 1.1.2
+      vite: 8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1)
       vue: 3.5.31(typescript@5.5.4)
 
   '@vue/babel-helper-vue-jsx-merge-props@1.4.0': {}
@@ -14895,25 +15180,6 @@ snapshots:
   '@vue/shared@3.5.31': {}
 
   '@vue/web-component-wrapper@1.3.0': {}
-
-  '@vueuse/core@10.7.2(vue@3.5.31(typescript@5.5.4))':
-    dependencies:
-      '@types/web-bluetooth': 0.0.20
-      '@vueuse/metadata': 10.7.2
-      '@vueuse/shared': 10.7.2(vue@3.5.31(typescript@5.5.4))
-      vue-demi: 0.14.10(vue@3.5.31(typescript@5.5.4))
-    transitivePeerDependencies:
-      - '@vue/composition-api'
-      - vue
-
-  '@vueuse/metadata@10.7.2': {}
-
-  '@vueuse/shared@10.7.2(vue@3.5.31(typescript@5.5.4))':
-    dependencies:
-      vue-demi: 0.14.10(vue@3.5.31(typescript@5.5.4))
-    transitivePeerDependencies:
-      - '@vue/composition-api'
-      - vue
 
   '@webassemblyjs/ast@1.9.0':
     dependencies:
@@ -16741,6 +17007,32 @@ snapshots:
       is-date-object: 1.1.0
       is-symbol: 1.1.1
 
+  esbuild@0.21.5:
+    optionalDependencies:
+      '@esbuild/aix-ppc64': 0.21.5
+      '@esbuild/android-arm': 0.21.5
+      '@esbuild/android-arm64': 0.21.5
+      '@esbuild/android-x64': 0.21.5
+      '@esbuild/darwin-arm64': 0.21.5
+      '@esbuild/darwin-x64': 0.21.5
+      '@esbuild/freebsd-arm64': 0.21.5
+      '@esbuild/freebsd-x64': 0.21.5
+      '@esbuild/linux-arm': 0.21.5
+      '@esbuild/linux-arm64': 0.21.5
+      '@esbuild/linux-ia32': 0.21.5
+      '@esbuild/linux-loong64': 0.21.5
+      '@esbuild/linux-mips64el': 0.21.5
+      '@esbuild/linux-ppc64': 0.21.5
+      '@esbuild/linux-riscv64': 0.21.5
+      '@esbuild/linux-s390x': 0.21.5
+      '@esbuild/linux-x64': 0.21.5
+      '@esbuild/netbsd-x64': 0.21.5
+      '@esbuild/openbsd-x64': 0.21.5
+      '@esbuild/sunos-x64': 0.21.5
+      '@esbuild/win32-arm64': 0.21.5
+      '@esbuild/win32-ia32': 0.21.5
+      '@esbuild/win32-x64': 0.21.5
+
   esbuild@0.23.0:
     optionalDependencies:
       '@esbuild/aix-ppc64': 0.23.0
@@ -17748,6 +18040,8 @@ snapshots:
     dependencies:
       postcss: 7.0.39
 
+  idb-keyval@6.3.0: {}
+
   ieee754@1.2.1: {}
 
   iferr@0.1.5: {}
@@ -18703,13 +18997,6 @@ snapshots:
 
   mkdirp@1.0.4: {}
 
-  mobx-angular@4.8.0(@angular/common@18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1))(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(mobx@7.1.8):
-    dependencies:
-      '@angular/common': 18.2.14(@angular/core@18.2.14(rxjs@7.8.1)(zone.js@0.14.10))(rxjs@7.8.1)
-      '@angular/core': 18.2.14(rxjs@7.8.1)(zone.js@0.14.10)
-      mobx: 7.1.8
-      tslib: 2.8.1
-
   mobx-react-lite@5.1.4(mobx@7.1.8)(react@19.3.1):
     dependencies:
       mobx: 7.1.8
@@ -18721,14 +19008,6 @@ snapshots:
       ts-essentials: 9.4.2(typescript@5.5.4)
     transitivePeerDependencies:
       - typescript
-
-  mobx-vue-lite@0.4.3(mobx@7.1.8)(vue@3.5.31(typescript@5.5.4)):
-    dependencies:
-      '@vueuse/core': 10.7.2(vue@3.5.31(typescript@5.5.4))
-      mobx: 7.1.8
-      vue: 3.5.31(typescript@5.5.4)
-    transitivePeerDependencies:
-      - '@vue/composition-api'
 
   mobx-vue@2.0.11(mobx@5.15.7)(vue@2.7.16):
     dependencies:
@@ -21525,7 +21804,19 @@ snapshots:
       core-util-is: 1.0.2
       extsprintf: 1.3.0
 
-  vite@8.3.8(@types/node@25.5.0)(esbuild@0.23.0)(sass@1.77.6)(terser@5.46.1):
+  vite@5.4.21(@types/node@25.5.0)(lightningcss@1.33.0)(sass@1.77.6)(terser@5.46.1):
+    dependencies:
+      esbuild: 0.21.5
+      postcss: 8.5.32
+      rollup: 4.22.4
+    optionalDependencies:
+      '@types/node': 25.5.0
+      fsevents: 2.3.3
+      lightningcss: 1.33.0
+      sass: 1.77.6
+      terser: 5.46.1
+
+  vite@8.3.8(@types/node@25.5.0)(sass@1.77.6)(terser@5.46.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -21534,7 +21825,6 @@ snapshots:
       tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 25.5.0
-      esbuild: 0.23.0
       fsevents: 2.3.3
       sass: 1.77.6
       terser: 5.46.1
@@ -21542,10 +21832,6 @@ snapshots:
   vlq@0.2.3: {}
 
   vm-browserify@1.1.2: {}
-
-  vue-demi@0.14.10(vue@3.5.31(typescript@5.5.4)):
-    dependencies:
-      vue: 3.5.31(typescript@5.5.4)
 
   vue-eslint-parser@7.11.0(eslint@6.8.0(supports-color@6.1.0))(supports-color@6.1.0):
     dependencies:

@@ -1,0 +1,42 @@
+{
+  "name": "@polotno-docs/polotno-listing-campaigns",
+  "version": "1.0.0",
+  "description": "Real estate CRM marketing automation. Bind property photos, listing data and brand colors to editable post and story templates, then batch export PNGs in a ZIP.",
+  "polotnoExample": {
+    "type": "application",
+    "sourceFiles": [
+      "package.json",
+      "README.md",
+      "index.html",
+      "vite.config.js",
+      "src/campaign.js",
+      "src/index.jsx",
+      "src/styles.css"
+    ],
+    "guide": "/demo/listing-campaigns",
+    "useCases": ["real-estate", "crm", "marketing-automation", "saas"],
+    "features": ["template-variables", "batch-export", "multi-format", "zip"]
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/dm-sans": "^5",
+    "@fontsource/dm-serif-display": "^5",
+    "@polotno/image-export": "^0.7.0",
+    "@polotno/schema": "^0.15.3",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.74.0",
+    "mobx-react-lite": "^5.1.4",
+    "polotno": "^4.27.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6",
+    "vite": "^8"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}

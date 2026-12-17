@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="720" viewBox="0 0 560 720">
+  <defs>
+    <linearGradient id="canvas" x2="1" y2=".14">
+      <stop stop-color="#ab9171"/>
+      <stop offset=".022" stop-color="#d6c2a2"/>
+      <stop offset=".068" stop-color="#faefd5"/>
+      <stop offset=".16" stop-color="#f1e4c8"/>
+      <stop offset=".45" stop-color="#fff5dc"/>
+      <stop offset=".78" stop-color="#efe1c4"/>
+      <stop offset=".9" stop-color="#e5d3b4"/>
+      <stop offset=".945" stop-color="#c9b698"/>
+      <stop offset=".98" stop-color="#ead9b7"/>
+      <stop offset="1" stop-color="#ab9171"/>
+    </linearGradient>
+    <linearGradient id="shade" x2=".05" y2="1">
+      <stop stop-color="#916e41" stop-opacity=".22"/>
+      <stop offset=".16" stop-color="#fff4d4" stop-opacity=".3"/>
+      <stop offset=".74" stop-color="#fff5e0" stop-opacity="0"/>
+      <stop offset=".94" stop-color="#825b32" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#664f2e" stop-opacity=".44"/>
+    </linearGradient>
+    <linearGradient id="webbing">
+      <stop stop-color="#bba27c"/>
+      <stop offset=".03" stop-color="#fff2d5"/>
+      <stop offset=".15" stop-color="#ded0b0"/>
+      <stop offset=".45" stop-color="#f6eacf"/>
+      <stop offset=".84" stop-color="#eddebc"/>
+      <stop offset=".98" stop-color="#d4bb95"/>
+      <stop offset="1" stop-color="#af9268"/>
+    </linearGradient>
+    <pattern id="weave" width="3" height="3" patternUnits="userSpaceOnUse">
+      <path stroke="#705020" stroke-width=".55" opacity=".5" d="M0 1H3M1 0v3"/>
+      <path stroke="#fff9e3" stroke-width=".75" d="M0 2H3M2 0v3"/>
+    </pattern>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+    <path id="bag" d="M37 233Q37 226 50 227Q169 230 276 235Q413 234 512 227Q524 225 524 236C522 296 528 349 523 368C521 409 526 478 525 541Q522 600 524 636Q527 671 510 690Q478 698 447 695Q287 692 226 696Q125 692 63 697Q42 696 35 667Q38 648 35 629C39 595 32 540 35 517Q40 412 35 366Q40 289 37 233Z"/>
+    <path id="handle" d="M164 259C164 94 186 34 279 34C380 34 394 117 396 259"/>
+    <clipPath id="cloth">
+      <use href="#bag"/>
+      <path fill-rule="evenodd" d="M148 260C148 80 177 18 279 18C392 18 410 118 412 260H380C378 118 364 50 279 50C198 50 180 99 180 260Z"/>
+    </clipPath>
+  </defs>
+  <g fill="none" stroke-width="32">
+    <use href="#handle" transform="translate(11 9) rotate(4 280 172)" stroke="#ae9778"/>
+    <use href="#handle" stroke="#b5a17d" stroke-width="34"/>
+    <use href="#handle" stroke="url(#webbing)"/>
+    <g stroke="#a8916d" stroke-dasharray="4 2" stroke-width="1.5">
+      <path d="M152 245C152 88 174 22 279 22C388 22 406 115 408 248"/>
+      <path d="M176 245C176 100 196 46 279 46C368 46 382 119 384 248"/>
+    </g>
+  </g>
+  <use href="#bag" fill="url(#canvas)"/>
+  <g clip-path="url(#cloth)">
+    <g filter="url(#soft)">
+      <path d="M145 242Q120 315 92 343Q126 326 158 254M405 244Q418 320 475 350L429 290Z M11 550Q60 600 140 624Q66 619 0 570M385 669Q450 610 546 590Q442 631 385 669M35 640Q120 658 129 700Q101 669 35 667" fill="#805521" opacity=".22"/>
+      <path d="M160 256Q165 303 112 380L186 260M37 611Q72 628 176 650L37 597M374 589Q490 583 550 507L545 551M491 655L400 700L529 670M438 231L461 391L450 239Z" fill="#fff9e4" opacity=".65"/>
+      <path d="M38 330L65 459L36 413M524 339Q454 426 532 558L483 478Z M429 696L526 657V721H31L28 663L68 691M60 686L31 630L60 656Z" fill="#805521" opacity=".33"/>
+    </g>
+    <use href="#bag" fill="url(#shade)"/>
+    <path fill="url(#canvas)" d="M30 221Q269 248 530 218V270Q303 287 30 270Z"/>
+    <path fill="none" stroke="#fff6df" stroke-width="3" opacity=".75" d="M37 228Q292 243 524 228M37 271Q303 288 524 271"/>
+    <path fill="none" stroke="#ae9268" stroke-width="1.4" stroke-dasharray="4 2" opacity=".8" d="M39 234Q292 249 524 234M33 264Q303 281 526 264M33 270Q303 287 526 270M43 230Q39 492 44 671Q47 687 60 688M515 230Q520 501 515 661Q512 683 505 683"/>
+    <path fill="#867150" opacity=".07" d="M143 230L181 231L184 277L141 276M379 231L417 230L420 275L377 275Z"/>
+    <path fill="none" stroke="#a79069" stroke-width="1.5" stroke-dasharray="4 2" d="M147 236L179 272V238L146 272Z M380 237L414 271V236L381 272Z"/>
+    <path fill="url(#weave)" opacity=".36" d="M0 0h560v720H0z"/>
+    <path filter="url(#grain)" opacity=".36" d="M0 0h560v720H0z"/>
+  </g>
+</svg>
