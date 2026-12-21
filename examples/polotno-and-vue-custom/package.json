@@ -2,29 +2,24 @@
   "name": "@polotno-docs/polotno-and-vue-custom",
   "private": true,
   "version": "0.0.0",
-  "description": "Embed Polotno editor into a Vue application with a custom React-built editor bundle",
+  "description": "Mount a custom Polotno editor in Vue with a Vite-built JavaScript module.",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "pnpm run build:editor && vite build",
     "preview": "vite preview",
-    "dev:editor": "parcel ./editor/index.html",
-    "build:editor": "parcel build ./editor/index.jsx --no-source-maps"
+    "dev:editor": "vite editor",
+    "build:editor": "node build-editor.mjs"
   },
   "main": "editor.js",
   "dependencies": {
-    "parcel": "^2.8.3",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "vue": "^3.2.47"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^4.0.0",
-    "buffer": "^5.7.1",
-    "process": "^0.11.10",
-    "punycode": "^1.4.1",
-    "querystring-es3": "^0.2.1",
+    "@vitejs/plugin-vue": "^6.1.1",
     "vite": "^8"
   }
 }

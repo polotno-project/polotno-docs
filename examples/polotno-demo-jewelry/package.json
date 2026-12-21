@@ -4,10 +4,10 @@
   "description": "Live demo of a 2D jewelry designer built on Polotno SDK: build a ring from parts, then render it photoreal with AI",
   "keywords": [],
   "dependencies": {
-    "lucide-react": "^1.72.0",
+    "lucide-react": "^1.94.0",
     "mobx": "7.1.8",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

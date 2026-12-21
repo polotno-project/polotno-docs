@@ -9,8 +9,10 @@ import { createStore } from 'polotno/model/store';
 import { jsonToPPTX } from '@polotno/pptx-export';
 import { Button } from 'polotno/primitives';
 
+const KEY = 'nFA5H9elEytDyPyvKL7T';
+
 const store = createStore({
-  key: 'nFA5H9elEytDyPyvKL7T',
+  key: KEY,
   showCredit: true,
 });
 
@@ -27,7 +29,7 @@ page.addElement({
 
 async function exportToPPTX() {
   const json = store.toJSON();
-  await jsonToPPTX({ json, output: 'design.pptx' });
+  await jsonToPPTX(json, 'design.pptx', { key: KEY });
 }
 
 export const App = () => {

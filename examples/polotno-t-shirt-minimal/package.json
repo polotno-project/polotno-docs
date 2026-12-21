@@ -6,7 +6,7 @@
   "dependencies": {
     "mobx": "7.1.8",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -14,7 +14,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^6",
-    "typescript": "^5",
+    "typescript": "^7.1.2",
     "vite": "^8"
   },
   "scripts": {

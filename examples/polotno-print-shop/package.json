@@ -14,18 +14,25 @@
       "src/poster.js"
     ],
     "guide": "/demo/print-shop",
-    "useCases": ["print-on-demand", "posters"],
-    "features": ["framed-preview", "bleed", "vector-pdf"]
+    "useCases": [
+      "print-on-demand",
+      "posters"
+    ],
+    "features": [
+      "framed-preview",
+      "bleed",
+      "vector-pdf"
+    ]
   },
   "type": "module",
   "dependencies": {
     "@fontsource/anton": "^5",
     "@fontsource/ibm-plex-mono": "^5",
-    "@polotno/pdf-export": "^0.22.0",
-    "@polotno/schema": "^0.15.3",
-    "lucide-react": "^1.74.0",
+    "@polotno/pdf-export": "^0.23.0",
+    "@polotno/schema": "^0.15.4",
+    "lucide-react": "^1.94.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

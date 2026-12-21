@@ -2,14 +2,14 @@
   "name": "polotno-examples-workspace",
   "version": "0.0.0",
   "private": true,
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.29.0",
   "workspaces": [
     "*"
   ],
   "description": "Workspace for Polotno example demos",
   "dependencies": {
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.23.0",
+    "polotno": "^4.27.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }

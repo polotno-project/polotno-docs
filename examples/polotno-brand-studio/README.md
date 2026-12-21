@@ -9,7 +9,7 @@ A white-label Polotno editor for a fictional outdoor brand. Pick a demo profile 
 
 ## Run locally
 
-Use Node 24 and pnpm. Put your own [Polotno browser key](https://polotno.com/my-account) in this example’s `.env.local` as `VITE_POLOTNO_KEY=your_browser_key`. Allow your local origin on the key. The fallback key belongs to the public polotno.com examples and can show a domain warning on localhost. Vite exposes this value to the browser, so use a browser key only.
+Use Node 26.15.1 or later and pnpm. Put your own [Polotno browser key](https://polotno.com/my-account) in this example’s `.env.local` as `VITE_POLOTNO_KEY=your_browser_key`. Allow your local origin on the key. The fallback key belongs to the public polotno.com examples and can show a domain warning on localhost. Vite exposes this value to the browser, so use a browser key only.
 
 ```sh
 pnpm install

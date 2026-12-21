@@ -29,11 +29,13 @@ import iccUrl from './ISOcoated_v2_eci.icc?url';
 // correctly in the editor and in PDF export.
 setRichTextEnabled(true);
 
+// demo key – please use your own in production projects
+// https://polotno.com/login
+const KEY = 'nFA5H9elEytDyPyvKL7T';
+
 // create store
 const store = createStore({
-  // demo key – please use your own in production projects
-  // https://polotno.com/login
-  key: 'nFA5H9elEytDyPyvKL7T',
+  key: KEY,
   showCredit: true,
 });
 
@@ -120,7 +122,7 @@ const ExportButton = ({ store }) => {
         await store.saveAsPDF({ fileName: 'design.pdf' });
         return;
       }
-      const attrs = {};
+      const attrs = { key: KEY };
       if (printReady) {
         attrs.pdfx = 'x-4';
         attrs.outputIntent = {

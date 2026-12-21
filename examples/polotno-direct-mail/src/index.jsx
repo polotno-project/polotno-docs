@@ -156,7 +156,7 @@ const ProofStep = observer(() => {
     const campaign = toJS(app.campaign);
     const mailable = app.donors.filter((d, i) => report.rows[i].mailable);
     const pieces = await Promise.all(mailable.map((d) => mergeDonor(template, d, campaign, { overlays: false })));
-    return jsonToPDFBlob(combine(pieces), { includeBleed: format().bleedIn > 0, onProgress });
+    return jsonToPDFBlob(combine(pieces), { key: KEY, includeBleed: format().bleedIn > 0, onProgress });
   };
   if (import.meta.env.DEV) window.__buildPdf = buildPdf;
 

@@ -4,8 +4,8 @@
   "description": "Demo showing how to customize the theme and styling of Polotno editor",
   "keywords": [],
   "dependencies": {
-    "lucide-react": "^1.72.0",
-    "polotno": "^4.27.0",
+    "lucide-react": "^1.94.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

@@ -8,6 +8,11 @@ import { Button } from 'polotno/primitives';
 import { ImagesGrid } from 'polotno/side-panel/images-grid';
 import { resolveVariables } from '@polotno/schema/variables';
 
+// this is a demo key just for that project
+// (!) please don't use it in your projects
+// to create your own API key please go here: https://polotno.com/login
+const KEY = 'nFA5H9elEytDyPyvKL7T';
+
 // Fill the design's `{{number}}` template variable with a new value. It
 // returns a filled copy and leaves the design in the editor as it is.
 const createVariation = (json) =>
@@ -31,7 +36,10 @@ export const VariationsSection = {
       for (let i = 0; i < 10; i++) {
         const variation = createVariation(json);
         // one page per SVG document
-        const svgString = await jsonToSVG({ ...variation, pages: [variation.pages[0]] });
+        const svgString = await jsonToSVG(
+          { ...variation, pages: [variation.pages[0]] },
+          { key: KEY },
+        );
         const url = svgToURL(svgString);
         urls.push({ name: `Variation ${i + 1}`, url });
       }

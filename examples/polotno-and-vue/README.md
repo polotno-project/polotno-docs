@@ -1,6 +1,6 @@
 # And Vue
 
-Demo showing how to integrate Polotno with Vue.js using Vue CLI.
+Run `pnpm install` and `pnpm serve` to open the Vue 3 demo with Vite. For local development, put your Polotno browser key in `.env.local` as `VITE_POLOTNO_KEY=your_browser_key`.
 
 ## Links
 

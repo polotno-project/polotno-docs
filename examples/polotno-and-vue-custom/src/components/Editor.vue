@@ -1,18 +1,13 @@
 <script setup>
-import { createEditor } from '../../editor';
-import {  onMounted } from 'vue'
+import { onMounted, ref } from 'vue';
+import { createEditor } from '/editor.js';
 
-
-onMounted(() => {
-  createEditor({
-    container: document.getElementById('editor'),
-  })
-})
-
+const editor = ref(null);
+onMounted(() => createEditor({ container: editor.value }));
 </script>
 
 <template>
-  <div id="editor"></div>
+  <div id="editor" ref="editor"></div>
 </template>
 
 <style scoped>

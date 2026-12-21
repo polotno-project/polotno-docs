@@ -4,9 +4,9 @@
   "description": "Demo showing how to create a custom templates library section in Polotno editor",
   "keywords": [],
   "dependencies": {
-    "@meronex/icons": "^1.0.0",
+    "@meronex/icons": "^4.0.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

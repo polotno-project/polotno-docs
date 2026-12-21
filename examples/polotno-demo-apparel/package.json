@@ -6,13 +6,22 @@
     "type": "application",
     "name": "T-shirt customizer",
     "guide": "/demo/t-shirt-customizer",
-    "useCases": ["apparel", "merchandise", "print-on-demand"],
-    "features": ["print-area", "two-sided", "transparent-png", "pdf-export"]
+    "useCases": [
+      "apparel",
+      "merchandise",
+      "print-on-demand"
+    ],
+    "features": [
+      "print-area",
+      "two-sided",
+      "transparent-png",
+      "pdf-export"
+    ]
   },
   "keywords": [],
   "dependencies": {
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

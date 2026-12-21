@@ -1,6 +1,6 @@
 # Frameworkless
 
-Demo showing how to use Polotno without a framework using Parcel bundler.
+Open `index.html` directly or run `pnpm install` and `pnpm start` to serve it with Vite.
 
 ## Links
 

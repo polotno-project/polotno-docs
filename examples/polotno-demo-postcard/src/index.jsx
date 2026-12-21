@@ -22,7 +22,8 @@ import {
   DownloadIcon,
 } from './ui.jsx';
 
-const store = createStore({ key: 'HyhTCjrrUThWw9E7dO_y', showCredit: false });
+const KEY = 'HyhTCjrrUThWw9E7dO_y';
+const store = createStore({ key: KEY, showCredit: false });
 window.store = store;
 
 const templateList = TEMPLATE_IDS.map((id) => ({ id, ...POSTCARD_TEMPLATES[id] }));
@@ -209,7 +210,7 @@ const BackToolbar = observer(({ fonts }) => {
 async function download() {
   await store.waitLoading();
   try {
-    const blob = await jsonToPDFBlob(store.toJSON());
+    const blob = await jsonToPDFBlob(store.toJSON(), { key: KEY });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Polotno in plain JavaScript</title>
+    <style>body { margin: 0; }</style>
+  </head>
+  <body>
+    <div id="editor"></div>
+    <script type="module">
+      import 'polotno/ui.css';
+      import { createEditor } from '/editor.js';
+
+      createEditor({ container: document.getElementById('editor') });
+    </script>
+  </body>
+</html>

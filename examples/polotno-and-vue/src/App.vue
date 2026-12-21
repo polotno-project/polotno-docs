@@ -1,32 +1,26 @@
-<template>
-  <div>
-    <!-- <div v-text="store.pages[0].children.length"></div> -->
-    <div id="polotno"></div>
-  </div>
-</template>
-<script>
-import { createDemoApp } from 'polotno/polotno-app';
-// import { observer } from "mobx-vue";
+<script setup>
+import { onBeforeUnmount, onMounted, ref } from 'vue';
+import { createPolotnoApp } from 'polotno';
+import 'polotno/ui.css';
 
-export default {
-  name: 'App',
-  data() {
-    return {
-      store: null,
-    };
-  },
-  mounted() {
-    const { store } = createDemoApp({
-      container: document.getElementById('polotno'),
-      key: 'YOUR_API_KEY', // you can create it here: https://polotno.com/login
-      // you can hide back-link on a paid license
-      // but it will be good if you can keep it for Polotno project support
-      showCredit: true,
-    });
-    this.store = store;
-  },
-};
+const editor = ref(null);
+let destroy;
+
+onMounted(() => {
+  const app = createPolotnoApp({
+    container: editor.value,
+    key: import.meta.env.VITE_POLOTNO_KEY || 'nFA5H9elEytDyPyvKL7T',
+    showCredit: true,
+  });
+  destroy = app.destroy;
+});
+
+onBeforeUnmount(() => destroy?.());
 </script>
+
+<template>
+  <div id="polotno" ref="editor"></div>
+</template>
 
 <style global>
 #polotno {

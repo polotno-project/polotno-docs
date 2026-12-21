@@ -18,15 +18,24 @@
       "src/studio.css"
     ],
     "guide": "/demo/brand-studio",
-    "useCases": ["white-label", "team-workspace", "saas"],
-    "features": ["roles", "asset-library", "autosave", "png-export"]
+    "useCases": [
+      "white-label",
+      "team-workspace",
+      "saas"
+    ],
+    "features": [
+      "roles",
+      "asset-library",
+      "autosave",
+      "png-export"
+    ]
   },
   "dependencies": {
-    "@polotno/image-export": "^0.7.0",
-    "idb-keyval": "^6.2.2",
-    "lucide-react": "^1.72.0",
+    "@polotno/image-export": "^0.7.1",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.94.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

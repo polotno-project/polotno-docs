@@ -7,8 +7,8 @@
     "start": "next start"
   },
   "dependencies": {
-    "next": "^16.3.4",
-    "polotno": "^4.27.0",
+    "next": "^16.5.3",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

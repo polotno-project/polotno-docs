@@ -22,7 +22,7 @@ import useSWR from 'swr';
 import {getGoogleFontImage, getGoogleFontsListAPI} from 'polotno/utils/api';
 import {getFontsList, globalFonts, isGoogleFontChanged} from 'polotno/utils/fonts';
 import type {TextElementType} from 'polotno/model/text-model';
-import {FixedSizeList} from 'react-window';
+import {List, type RowComponentProps} from 'react-window';
 
 const Image = styled('img')`
     height: 20px;
@@ -84,6 +84,30 @@ const FontItem = ({fontFamily, handleClick, active, store, isCustom}: {
   );
 };
 
+function FontRow({ariaAttributes, index, style, fonts, activeFont, store, onFontSelect}: RowComponentProps<{
+  fonts: string[];
+  activeFont: string;
+  store: StoreType;
+  onFontSelect: (family: string) => void;
+}>) {
+  const item = fonts[index];
+  return (
+    <div {...ariaAttributes} style={style}>
+      <FontItem
+        key={item}
+        fontFamily={item}
+        active={activeFont === item}
+        handleClick={() => onFontSelect(item)}
+        store={store}
+        isCustom={
+          store.fonts.some((f) => f.fontFamily === item) ||
+          globalFonts.some((f) => f.fontFamily === item)
+        }
+      />
+    </div>
+  );
+}
+
 const FontMenu = ({store, fonts, activeFont, activeFontLabel, onFontSelect}: {
   store: StoreType;
   fonts: string[];
@@ -103,29 +127,12 @@ const FontMenu = ({store, fonts, activeFont, activeFontLabel, onFontSelect}: {
             <div>
               <Input autoFocus onChange={(e) => setQuery(e.target.value)} value={query} />
               <div style={{paddingTop: '5px'}}>
-                <FixedSizeList
-                    height={Math.min(400, filteredFonts.length * 30) + 10}
-                    width={210}
-                    itemCount={filteredFonts.length}
-                    itemSize={30}
-                    children={({index, style}) => {
-                      const item = filteredFonts[index];
-                      return (
-                          <div style={style}>
-                            <FontItem
-                                key={item}
-                                fontFamily={item}
-                                active={activeFont === item}
-                                handleClick={() => onFontSelect(item)}
-                                store={store}
-                                isCustom={
-                                    store.fonts.some((f) => f.fontFamily === item) ||
-                                    globalFonts.some((f) => f.fontFamily === item)
-                                }
-                            />
-                          </div>
-                      );
-                    }}
+                <List
+                    style={{height: Math.min(400, filteredFonts.length * 30) + 10, width: 210}}
+                    rowCount={filteredFonts.length}
+                    rowHeight={30}
+                    rowComponent={FontRow}
+                    rowProps={{fonts: filteredFonts, activeFont, store, onFontSelect}}
                 />
               </div>
             </div>

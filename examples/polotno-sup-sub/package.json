@@ -5,8 +5,8 @@
   "keywords": [],
   "dependencies": {
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
-    "quill": "^2.0.0",
+    "polotno": "^4.27.1",
+    "quill": "^2.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

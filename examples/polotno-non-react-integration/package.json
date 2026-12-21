@@ -1,24 +1,23 @@
 {
   "name": "@polotno-docs/polotno-non-react-integration",
   "version": "1.0.0",
-  "description": "Demo showing how to integrate Polotno without React using Parcel bundler",
+  "type": "module",
+  "description": "Build a custom Polotno editor with Vite and mount it in a plain HTML page.",
   "scripts": {
-    "dev": "parcel ./editor/index.html",
-    "build": "parcel build ./editor/index.js --no-source-maps"
+    "dev": "vite",
+    "build": "pnpm run build:editor && vite build",
+    "preview": "vite preview",
+    "build:editor": "node build-editor.mjs"
   },
   "main": "editor.js",
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "parcel": "^2.7.0",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "buffer": "^5.7.1",
-    "process": "^0.11.10",
-    "punycode": "^1.4.1",
-    "querystring-es3": "^0.2.1"
+    "vite": "^8"
   }
 }

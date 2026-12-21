@@ -1,31 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-
-    <style>
-      body {
-        padding: 0;
-        margin: 0;
-      }
-      #root {
-        width: 100vw;
-        height: 100%;
-      }
-    </style>
-    <link
-    href="https://unpkg.com/polotno@4/ui.css"
-    rel="stylesheet"
-  />
-</head>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Custom Polotno editor</title>
+    <style>body { margin: 0; } #editor { height: 100vh; }</style>
+  </head>
   <body>
-    <div id="root"></div>
-    <script src="./index.jsx" type="module"></script>
-    <script>
-      window.onload = () => {
-        window.createEditor({ container: document.getElementById('root') });
-      };
+    <div id="editor"></div>
+    <script type="module">
+      import 'polotno/ui.css';
+      import { createEditor } from './index.jsx';
+
+      createEditor({ container: document.getElementById('editor') });
     </script>
   </body>
 </html>

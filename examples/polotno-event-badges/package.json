@@ -5,14 +5,21 @@
   "polotnoExample": {
     "type": "application",
     "guide": "/demo/event-badges",
-    "useCases": ["events", "variable-data-printing"],
-    "features": ["template-variables", "batch-export", "spreadsheet"]
+    "useCases": [
+      "events",
+      "variable-data-printing"
+    ],
+    "features": [
+      "template-variables",
+      "batch-export",
+      "spreadsheet"
+    ]
   },
   "keywords": [],
   "dependencies": {
-    "@polotno/image-export": "^0.7.0",
-    "@polotno/schema": "^0.15.3",
-    "polotno": "^4.27.0",
+    "@polotno/image-export": "^0.7.1",
+    "@polotno/schema": "^0.15.4",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

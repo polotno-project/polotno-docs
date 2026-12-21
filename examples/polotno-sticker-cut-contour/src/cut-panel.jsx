@@ -7,6 +7,11 @@ import { jsonToPDFBlob } from '@polotno/pdf-export/browser';
 import { cutPath } from './contour.js';
 import { svgDataUrl } from './artwork.js';
 
+// this is a demo key just for that project
+// (!) please don't use it in your projects
+// to create your own API key please go here: https://polotno.com/login
+const KEY = 'HyhTCjrrUThWw9E7dO_y';
+
 // The cut line is an ordinary SVG element in a colour no artwork uses. At
 // export, `spotColors` maps that colour to a spot ink named CutContour, so the
 // line reaches the PDF as its own separation, apart from the printed artwork.
@@ -139,7 +144,10 @@ export const CutPanel = observer(({ store }) => {
       state.message = '';
     });
     try {
-      const blob = await jsonToPDFBlob(store.toJSON(), { spotColors: { [CUT_COLOR]: CUT_INK } });
+      const blob = await jsonToPDFBlob(store.toJSON(), {
+        key: KEY,
+        spotColors: { [CUT_COLOR]: CUT_INK },
+      });
       download(blob, 'sticker-cutcontour.pdf');
       runInAction(() => (state.message = 'Downloaded. In Acrobat, Output Preview shows the CutContour plate.'));
     } catch (e) {

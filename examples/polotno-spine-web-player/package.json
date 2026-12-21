@@ -5,11 +5,11 @@
   "keywords": [],
   "dependencies": {
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-konva": "^19.3.2",
-    "react-konva-utils": "^2.1.0"
+    "react-konva-utils": "^2.1.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6",

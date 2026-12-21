@@ -11,7 +11,7 @@ Reloading resets both views.
 
 ## Run locally
 
-Use Node 24 and pnpm. Run `pnpm install` and `pnpm dev` in this directory.
+Use Node 26.15.1 or later and pnpm. Run `pnpm install` and `pnpm dev` in this directory.
 Set `VITE_POLOTNO_KEY` in `.env.local` to a browser key for your origin.
 The fallback is for polotno.com and can show a trial watermark elsewhere.
 

@@ -16,18 +16,28 @@
       "src/wildflowers.svg"
     ],
     "guide": "/demo/product-personalizer",
-    "useCases": ["ecommerce", "merchandise", "personalization"],
-    "features": ["template-variables", "dynamic-form", "live-preview", "transparent-png", "order-json"]
+    "useCases": [
+      "ecommerce",
+      "merchandise",
+      "personalization"
+    ],
+    "features": [
+      "template-variables",
+      "dynamic-form",
+      "live-preview",
+      "transparent-png",
+      "order-json"
+    ]
   },
   "type": "module",
   "dependencies": {
     "@fontsource/dm-sans": "^5",
     "@fontsource/dm-serif-display": "^5",
-    "@polotno/image-export": "^0.7.0",
-    "@polotno/schema": "^0.15.3",
-    "lucide-react": "^1.74.0",
+    "@polotno/image-export": "^0.7.1",
+    "@polotno/schema": "^0.15.4",
+    "lucide-react": "^1.94.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.0",
+    "polotno": "^4.27.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

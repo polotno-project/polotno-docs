@@ -4,7 +4,6 @@
   "view": "browser",
   "template": "node",
   "container": {
-    "node": "16",
     "startScript": "dev"
   }
 }
