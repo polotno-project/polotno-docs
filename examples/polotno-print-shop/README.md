@@ -5,7 +5,7 @@ From the examples workspace, run `pnpm install` and then
 run `pnpm install` and `pnpm dev` in the example folder. Set `VITE_POLOTNO_KEY`
 in this folder's `.env.local` to a [browser key](https://polotno.com/login)
 that covers your origin. The fallback belongs to polotno.com. Other origins
-can show a license warning and trial watermark.
+can show Polotno branding.
 
 Edit the two text fields or double-click the lettering on the poster. The
 illustration stays locked. The fields use Latin fonts bundled with the app.
