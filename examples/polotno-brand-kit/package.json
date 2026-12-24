@@ -6,7 +6,7 @@
   "dependencies": {
     "konva": "^10.14.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.1",
+    "polotno": "^4.28.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-window": "^2.5.6",

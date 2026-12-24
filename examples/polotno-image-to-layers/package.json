@@ -4,10 +4,10 @@
   "description": "Turn a flat image into editable layers with Polotno and export the result as PNG, PDF or PowerPoint",
   "keywords": [],
   "dependencies": {
-    "@polotno/pdf-export": "^0.23.0",
-    "@polotno/pptx-export": "^0.19.0",
+    "@polotno/pdf-export": "^0.24.0",
+    "@polotno/pptx-export": "^0.20.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.1",
+    "polotno": "^4.28.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

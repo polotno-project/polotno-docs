@@ -31,12 +31,12 @@
   "dependencies": {
     "@fontsource/dm-sans": "^5",
     "@fontsource/dm-serif-display": "^5",
-    "@polotno/image-export": "^0.7.1",
-    "@polotno/schema": "^0.15.4",
+    "@polotno/image-export": "^0.8.0",
+    "@polotno/schema": "^0.16.0",
     "jszip": "^3.10.2",
     "lucide-react": "^1.94.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.27.1",
+    "polotno": "^4.28.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
