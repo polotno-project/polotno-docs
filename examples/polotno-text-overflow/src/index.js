@@ -2,6 +2,7 @@ import { reaction } from 'mobx';
 
 import { createDemoApp } from 'polotno/polotno-app';
 import { setTextOverflow } from 'polotno/config';
+import 'polotno/ui.css';
 
 const { store } = createDemoApp({
   container: document.getElementById('root'),

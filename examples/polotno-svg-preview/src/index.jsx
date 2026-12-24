@@ -8,6 +8,7 @@ import { SidePanel, DEFAULT_SECTIONS } from 'polotno/side-panel';
 import { Workspace } from 'polotno/canvas/workspace';
 
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 import { VariationsSection } from './VariationsPanel';
 
 const store = createStore({

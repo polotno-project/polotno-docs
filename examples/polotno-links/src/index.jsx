@@ -7,6 +7,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { SidePanel } from 'polotno/side-panel';
 import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 import { design } from './design';
 import { LinkButton } from './link-button';

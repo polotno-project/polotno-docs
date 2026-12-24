@@ -1,5 +1,6 @@
 import { createDemoApp } from 'polotno/polotno-app';
 import { setTextVerticalResizeEnabled } from 'polotno/config';
+import 'polotno/ui.css';
 
 setTextVerticalResizeEnabled(true);
 

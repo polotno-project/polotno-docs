@@ -10,6 +10,7 @@ import { Workspace } from 'polotno/canvas/workspace';
 import { setDefaultQuery } from 'polotno/side-panel/background-panel';
 
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 setDefaultQuery('city');
 

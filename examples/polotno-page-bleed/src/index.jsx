@@ -15,6 +15,7 @@ import { PagesTimeline } from 'polotno/pages-timeline';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
 import { observer } from 'mobx-react-lite';
+import 'polotno/ui.css';
 
 // create store
 const store = createStore({

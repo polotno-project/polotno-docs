@@ -11,6 +11,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
 
 import { DEFAULT_SECTIONS } from 'polotno/side-panel';
+import 'polotno/ui.css';
 import { ResizePanel } from './resize-panel';
 
 const ResizeSection = DEFAULT_SECTIONS.find(

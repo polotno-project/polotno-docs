@@ -33,6 +33,7 @@ import {
 } from 'polotno/primitives';
 
 import { Sun, Moon } from 'lucide-react';
+import 'polotno/ui.css';
 
 import { themes } from './themes';
 

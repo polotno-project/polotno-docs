@@ -28,6 +28,7 @@ import { SectionTab } from 'polotno/side-panel';
 import { ImagesGrid } from 'polotno/side-panel/images-grid';
 // import our own icon
 import MdPhotoLibrary from '@meronex/icons/md/MdPhotoLibrary';
+import 'polotno/ui.css';
 
 const store = createStore({
   // this is a demo key just for that project

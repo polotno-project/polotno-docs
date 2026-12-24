@@ -18,6 +18,7 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
 } from 'polotno/primitives';
+import 'polotno/ui.css';
 
 import 'polotno/ui.css';
 

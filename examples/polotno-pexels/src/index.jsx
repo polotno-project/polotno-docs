@@ -12,6 +12,7 @@ import { PagesTimeline } from 'polotno/pages-timeline';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
 import { DEFAULT_SECTIONS } from 'polotno/side-panel';
+import 'polotno/ui.css';
 import { PexelsSection } from './pexels-section';
 
 const store = createStore({

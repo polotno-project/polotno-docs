@@ -7,6 +7,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { SidePanel, DEFAULT_SECTIONS, VariablesSection } from 'polotno/side-panel';
 import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 import { PreviewButton } from './preview-button';
 import { json } from './sample';
 

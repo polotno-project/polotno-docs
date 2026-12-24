@@ -8,6 +8,7 @@ import { Toolbar } from 'polotno/toolbar/toolbar';
 import { PagesTimeline } from 'polotno/pages-timeline';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 import { PageControls } from './page-controls';
 

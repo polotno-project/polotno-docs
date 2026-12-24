@@ -9,6 +9,7 @@ import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
 
 import { setAnimationsEnabled } from 'polotno/config';
+import 'polotno/ui.css';
 
 setAnimationsEnabled(true);
 

@@ -36,6 +36,7 @@ unstable_setQuillFormats([
 ]);
 
 import Quill from 'quill';
+import 'polotno/ui.css';
 const Inline = Quill.import('blots/inline');
 
 // Subscript blot

@@ -8,6 +8,7 @@ import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
 import { jsonToPPTX } from '@polotno/pptx-export';
 import { Button } from 'polotno/primitives';
+import 'polotno/ui.css';
 
 const KEY = 'nFA5H9elEytDyPyvKL7T';
 

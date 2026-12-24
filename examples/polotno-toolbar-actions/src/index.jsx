@@ -8,6 +8,7 @@ import { PagesTimeline } from 'polotno/pages-timeline';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { DownloadButton } from 'polotno/toolbar/download-button';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 const store = createStore({
   // this is a demo key just for that project

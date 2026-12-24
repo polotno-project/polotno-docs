@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client';
 import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
 import { Button, ButtonGroup, Navbar, NavbarGroup } from 'polotno/primitives';
+import 'polotno/ui.css';
 
 const store = createStore({
   key: 'nFA5H9elEytDyPyvKL7T',

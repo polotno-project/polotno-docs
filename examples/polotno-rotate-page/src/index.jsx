@@ -9,6 +9,7 @@ import { Workspace } from 'polotno/canvas/workspace';
 import { Button } from 'polotno/primitives';
 
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 import { rotatePages } from './rotate-pages';
 
 const store = createStore({

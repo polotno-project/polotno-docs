@@ -15,6 +15,7 @@ import { Tooltip } from 'polotno/canvas/tooltip';
 import { Button } from 'polotno/primitives';
 import { createStore } from 'polotno/model/store';
 import { setTextOverflow, setAnimationsEnabled } from 'polotno/config';
+import 'polotno/ui.css';
 
 import Topbar from './topbar';
 import { fillTemplate } from './listing';

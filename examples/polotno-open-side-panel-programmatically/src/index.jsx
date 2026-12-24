@@ -14,6 +14,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
 
 import { DEFAULT_SECTIONS } from 'polotno/side-panel';
+import 'polotno/ui.css';
 
 const store = createStore({
   // this is a demo key just for that project

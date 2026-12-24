@@ -20,6 +20,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
 import { setRichTextEnabled } from 'polotno/config';
 import { jsonToPDFBlob } from '@polotno/pdf-export/browser';
+import 'polotno/ui.css';
 // ISO Coated v2 (based on FOGRA39) – the ICC printing condition PDF/X embeds
 // as its output intent. Loaded lazily, only when a print-ready export runs.
 import iccUrl from './ISOcoated_v2_eci.icc?url';

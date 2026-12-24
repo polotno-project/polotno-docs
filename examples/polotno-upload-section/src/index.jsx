@@ -11,6 +11,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
 
 import { DEFAULT_SECTIONS } from 'polotno/side-panel';
+import 'polotno/ui.css';
 import { UploadPanel } from './upload-panel';
 
 // find default upload section

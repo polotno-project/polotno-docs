@@ -13,6 +13,7 @@ import { createStore } from 'polotno/model/store';
 import { Button, Spinner, Textarea } from 'polotno/primitives';
 
 import AiOutlineExperiment from '@meronex/icons/ai/AiOutlineExperiment';
+import 'polotno/ui.css';
 
 const POLOTNO_KEY = 'nFA5H9elEytDyPyvKL7T';
 

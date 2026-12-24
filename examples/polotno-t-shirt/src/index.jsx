@@ -16,6 +16,7 @@ import { PageControls as DefaultPageControls } from "polotno/canvas/page-control
 import { Button } from 'polotno/primitives';
 
 import { createStore } from "polotno/model/store";
+import "polotno/ui.css";
 
 const store = createStore({
   key: "nFA5H9elEytDyPyvKL7T", // you can create it here: https://polotno.com/login

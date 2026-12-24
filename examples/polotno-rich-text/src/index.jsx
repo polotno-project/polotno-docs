@@ -15,6 +15,7 @@ import {
   setQuillContent,
 } from 'polotno/canvas/html-element';
 import { Button } from 'polotno/primitives';
+import 'polotno/ui.css';
 
 setRichTextEnabled(true);
 

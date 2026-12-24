@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client';
 
 import Workspace from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 const store = createStore({
   // this is a demo key just for that project

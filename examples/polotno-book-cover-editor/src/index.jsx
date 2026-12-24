@@ -8,6 +8,7 @@ import { PagesTimeline } from 'polotno/pages-timeline';
 import { Workspace } from 'polotno/canvas/workspace';
 import { SidePanel } from 'polotno/side-panel';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 import { Preview } from './preview';
 

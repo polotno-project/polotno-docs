@@ -9,6 +9,7 @@ import { SidePanel } from 'polotno/side-panel';
 import { Toolbar } from 'polotno/toolbar/toolbar';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 // Be sure to include styles at some point, probably during your bootstrapping
 import { SvgEditTableButton, tableToSvg } from './edit-table';
 

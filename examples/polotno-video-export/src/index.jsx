@@ -11,6 +11,7 @@ import { createStore } from 'polotno/model/store';
 import { storeToVideo } from '@polotno/video-export';
 
 import { setAnimationsEnabled } from 'polotno/config';
+import 'polotno/ui.css';
 setAnimationsEnabled(true);
 
 const store = createStore({

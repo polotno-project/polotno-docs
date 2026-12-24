@@ -20,6 +20,7 @@ import { DEFAULT_SECTIONS } from 'polotno/side-panel';
 import { SectionTab } from 'polotno/side-panel';
 // import our own icon
 import BsFillGrid3X3GapFill from '@meronex/icons/bs/BsFillGrid3X3GapFill';
+import 'polotno/ui.css';
 
 // create store
 const store = createStore({

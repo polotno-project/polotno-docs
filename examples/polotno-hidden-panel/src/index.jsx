@@ -11,6 +11,7 @@ import { PagesTimeline } from 'polotno/pages-timeline';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
 import { Input } from 'polotno/primitives';
+import 'polotno/ui.css';
 
 const store = createStore({
   // this is a demo key just for that project

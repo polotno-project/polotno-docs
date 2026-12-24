@@ -11,6 +11,7 @@ import { observer } from 'mobx-react-lite';
 import { Button } from 'polotno/primitives';
 
 import { setAnimationsEnabled } from 'polotno/config';
+import 'polotno/ui.css';
 setAnimationsEnabled(true);
 
 const store = createStore({

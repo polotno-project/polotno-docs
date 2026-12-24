@@ -7,6 +7,7 @@ import { Toolbar } from 'polotno/toolbar/toolbar';
 import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { PagesTimeline } from 'polotno/pages-timeline';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 import heroJson from './hero.json';
 
 const store = createStore({ key: 'nFA5H9elEytDyPyvKL7T', showCredit: true });

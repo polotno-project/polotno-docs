@@ -8,6 +8,7 @@ import { SidePanel, SectionTab, DEFAULT_SECTIONS } from 'polotno/side-panel';
 import { Workspace } from 'polotno/canvas/workspace';
 import { Button, Switch } from 'polotno/primitives';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 const store = createStore({
   key: 'nFA5H9elEytDyPyvKL7T',

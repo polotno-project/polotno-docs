@@ -1,4 +1,5 @@
 import { createDemoApp } from 'polotno/polotno-app';
+import 'polotno/ui.css';
 
 import './star-element';
 

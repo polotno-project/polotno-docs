@@ -6,6 +6,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { SidePanel } from 'polotno/side-panel';
 import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 const store = createStore({
   key: 'nFA5H9elEytDyPyvKL7T', // you can create it here: https://polotno.com/login
@@ -17,24 +18,17 @@ const page = store.addPage();
 
 export const Editor = () => {
   return (
-    <>
-      {/* use CDN for css, you can also use local css file */}
-      <link
-        href="https://unpkg.com/polotno@4/ui.css"
-        rel="stylesheet"
-      />
-      <PolotnoContainer style={{ width: '100vw', height: '100vh' }}>
-        <SidePanelWrap>
-          <SidePanel store={store} />
-        </SidePanelWrap>
-        <WorkspaceWrap>
-          <Toolbar store={store} downloadButtonEnabled />
-          <Workspace store={store} />
-          <ZoomButtons store={store} />
-          <PagesTimeline store={store} />
-        </WorkspaceWrap>
-      </PolotnoContainer>
-    </>
+    <PolotnoContainer style={{ width: '100vw', height: '100vh' }}>
+      <SidePanelWrap>
+        <SidePanel store={store} />
+      </SidePanelWrap>
+      <WorkspaceWrap>
+        <Toolbar store={store} downloadButtonEnabled />
+        <Workspace store={store} />
+        <ZoomButtons store={store} />
+        <PagesTimeline store={store} />
+      </WorkspaceWrap>
+    </PolotnoContainer>
   );
 };
 

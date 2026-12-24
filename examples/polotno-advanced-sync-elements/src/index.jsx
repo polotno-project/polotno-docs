@@ -8,6 +8,7 @@ import { SidePanel } from 'polotno/side-panel';
 import { Workspace } from 'polotno/canvas/workspace';
 import { Button } from 'polotno/primitives';
 import { nanoid } from 'nanoid';
+import 'polotno/ui.css';
 import { setupSync } from './sync';
 
 import { createStore } from 'polotno/model/store';

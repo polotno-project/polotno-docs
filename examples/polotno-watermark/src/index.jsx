@@ -6,6 +6,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { SidePanel, DEFAULT_SECTIONS } from 'polotno/side-panel';
 import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 import { WatermarkSection } from './WatermarkSection';
 import { DEFAULT_CONFIG, WATERMARK, renderWatermark } from './watermark';

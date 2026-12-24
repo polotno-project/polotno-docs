@@ -9,6 +9,7 @@ import { Workspace } from 'polotno/canvas/workspace';
 import { Button } from 'polotno/primitives';
 import { createStore } from 'polotno/model/store';
 import { svgToJson } from '@polotno/svg-import';
+import 'polotno/ui.css';
 
 const store = createStore({
   key: 'nFA5H9elEytDyPyvKL7T',

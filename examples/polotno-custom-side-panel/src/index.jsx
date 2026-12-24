@@ -26,6 +26,7 @@ import {
 import { SectionTab } from 'polotno/side-panel';
 // import our own icon
 import FaShapes from '@meronex/icons/fa/FaShapes';
+import 'polotno/ui.css';
 
 const store = createStore({
   // this is a demo key just for that project

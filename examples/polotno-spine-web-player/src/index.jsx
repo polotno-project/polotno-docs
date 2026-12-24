@@ -10,6 +10,7 @@ import { Workspace } from 'polotno/canvas/workspace';
 import { Button } from 'polotno/primitives';
 
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 import { downloadAsHTML } from './exportHTML';
 import { demoTemplate } from './template';
 import './SpinePlayer'; // Import to register the component

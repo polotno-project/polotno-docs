@@ -10,6 +10,7 @@ import { ZoomButtons } from 'polotno/toolbar/zoom-buttons';
 import { createStore } from 'polotno/model/store';
 
 import { DEFAULT_SECTIONS } from 'polotno/side-panel';
+import 'polotno/ui.css';
 import { TemplatesSection } from './templates-panel';
 
 const store = createStore({

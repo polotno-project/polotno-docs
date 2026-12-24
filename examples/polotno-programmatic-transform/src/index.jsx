@@ -19,6 +19,7 @@ import {
 import { forEveryChild } from 'polotno/model/group-model';
 
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 const store = createStore({
   key: 'nFA5H9elEytDyPyvKL7T',

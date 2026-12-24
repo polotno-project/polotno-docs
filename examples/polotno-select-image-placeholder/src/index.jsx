@@ -9,6 +9,7 @@ import { Workspace } from 'polotno/canvas/workspace';
 import { reaction } from 'mobx';
 
 import { createStore } from 'polotno/model/store';
+import 'polotno/ui.css';
 
 const store = createStore({
   key: 'nFA5H9elEytDyPyvKL7T', // you can create it here: https://polotno.com/login

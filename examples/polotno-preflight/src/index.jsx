@@ -14,6 +14,7 @@ const SECTIONS = DEFAULT_SECTIONS.filter((s) =>
 import { Workspace } from 'polotno/canvas/workspace';
 import { createStore } from 'polotno/model/store';
 import { setGoogleFonts } from 'polotno/utils/fonts';
+import 'polotno/ui.css';
 
 import { PreflightPanel } from './preflight-panel.jsx';
 import { ARTWORK, BRAND_FONTS } from './artwork.js';
