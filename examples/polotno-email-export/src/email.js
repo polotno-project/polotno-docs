@@ -5,7 +5,7 @@ import { jsonToEmailHTML } from '@polotno/email-export';
 import { resolveVariables } from '@polotno/schema/variables';
 import { RECIPIENTS } from './recipients.js';
 
-// Demo key for this project only. Create your own at https://polotno.com/cabinet
+// Demo key for this project only. Create your own at https://polotno.com/login
 export const KEY = 'HyhTCjrrUThWw9E7dO_y';
 
 export const DESKTOP = 'desktop';
