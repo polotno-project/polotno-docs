@@ -7,7 +7,7 @@ from the store, adds pages and saves one draft in this browser. Click
 ## Run locally
 
 1. Set `VITE_POLOTNO_KEY` in `.env.local` to a
-   [browser key](https://polotno.com/docs/overview#2-get-an-api-key) for
+   [browser key](https://polotno.com/docs/overview#add-your-api-key) for
    `http://localhost:*`. Use `localhost` as the host when you open
    the app.
 2. Run `pnpm install`, then `pnpm dev` and open the local URL.

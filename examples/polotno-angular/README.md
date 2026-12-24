@@ -7,7 +7,7 @@ count from the store, adds pages and saves one draft in this browser. Click
 ## Run locally
 
 1. Replace the polotno.com demo key in `src/app/app.component.ts` with a
-   [browser key](https://polotno.com/docs/overview#2-get-an-api-key) for
+   [browser key](https://polotno.com/docs/overview#add-your-api-key) for
    `http://localhost:*`. Use `localhost` as the host when you open the app.
 2. Run `pnpm install`. If a standalone install reports ignored build scripts,
    run `pnpm approve-builds` to review the Angular build dependencies, then
