@@ -10,7 +10,7 @@ import SiPexels from '@meronex/icons/si/SiPexels';
 
 // this is a demo key just for that project
 // (!) please don't use it in your projects
-// to create your own API key please go here: https://polotno.com/login
+// to create your own API key please go here: https://polotno.com/sdk/sign-up
 const key = 'nFA5H9elEytDyPyvKL7T';
 
 // use Polotno API proxy into Pexels

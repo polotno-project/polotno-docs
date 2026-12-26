@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "polotno": "^4.28.0",
+    "polotno": "^4.28.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "vue": "^3.5.47"

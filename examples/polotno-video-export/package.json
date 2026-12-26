@@ -4,8 +4,8 @@
   "description": "Demo showing video export in Polotno editor",
   "keywords": [],
   "dependencies": {
-    "@polotno/video-export": "0.9.0",
-    "polotno": "^4.28.0",
+    "@polotno/video-export": "0.9.1",
+    "polotno": "^4.28.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

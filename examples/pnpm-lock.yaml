@@ -192,8 +192,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -204,8 +204,8 @@ importers:
   polotno-admin-role:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -229,8 +229,8 @@ importers:
         specifier: ^6.0.2
         version: 6.0.2
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -254,8 +254,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -273,8 +273,8 @@ importers:
   polotno-ai-image-tools:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -301,8 +301,8 @@ importers:
   polotno-and-vue:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -323,8 +323,8 @@ importers:
   polotno-and-vue-custom:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -357,8 +357,8 @@ importers:
         specifier: ^22.3.4
         version: 22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -388,8 +388,8 @@ importers:
   polotno-animations:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -413,8 +413,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -435,8 +435,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -454,8 +454,8 @@ importers:
   polotno-background-sidepanel:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -482,8 +482,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -504,8 +504,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -529,8 +529,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -554,8 +554,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -579,8 +579,8 @@ importers:
   polotno-brand-studio:
     dependencies:
       '@polotno/image-export':
-        specifier: ^0.8.0
-        version: 0.8.0
+        specifier: ^0.8.1
+        version: 0.8.1
       idb-keyval:
         specifier: ^6.3.0
         version: 6.3.0
@@ -591,8 +591,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -616,8 +616,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -641,8 +641,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -669,8 +669,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       qrcode:
         specifier: ^1.5.4
         version: 1.5.4
@@ -710,8 +710,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -738,8 +738,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -757,8 +757,8 @@ importers:
   polotno-demo:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -779,8 +779,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -804,8 +804,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -823,8 +823,8 @@ importers:
   polotno-demo-image-editor:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -851,8 +851,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -870,11 +870,11 @@ importers:
   polotno-demo-lottie:
     dependencies:
       '@polotno/video-export':
-        specifier: 0.9.0
-        version: 0.9.0(@napi-rs/canvas@1.2.1)(polotno@4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2))
+        specifier: 0.9.1
+        version: 0.9.1(@napi-rs/canvas@1.2.1)(polotno@4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2))
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -898,8 +898,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -917,8 +917,8 @@ importers:
   polotno-demo-postcard:
     dependencies:
       '@polotno/pdf-export':
-        specifier: ^0.24.0
-        version: 0.24.0
+        specifier: ^0.24.1
+        version: 0.24.1
       mobx:
         specifier: 7.1.8
         version: 7.1.8
@@ -926,8 +926,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -951,8 +951,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -976,8 +976,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -995,11 +995,11 @@ importers:
   polotno-demo-video-editor:
     dependencies:
       '@polotno/video-export':
-        specifier: 0.9.0
-        version: 0.9.0(@napi-rs/canvas@1.2.1)(polotno@4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2))
+        specifier: 0.9.1
+        version: 0.9.1(@napi-rs/canvas@1.2.1)(polotno@4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2))
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1017,8 +1017,8 @@ importers:
   polotno-demo-vite:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1036,8 +1036,8 @@ importers:
   polotno-design-validation:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1055,8 +1055,8 @@ importers:
   polotno-direct-mail:
     dependencies:
       '@polotno/pdf-export':
-        specifier: ^0.24.0
-        version: 0.24.0
+        specifier: ^0.24.1
+        version: 0.24.1
       '@polotno/schema':
         specifier: ^0.16.0
         version: 0.16.0
@@ -1070,8 +1070,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       qrcode:
         specifier: ^1.5.4
         version: 1.5.4
@@ -1095,8 +1095,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1120,8 +1120,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1139,8 +1139,8 @@ importers:
   polotno-email-export:
     dependencies:
       '@polotno/email-export':
-        specifier: ^0.7.0
-        version: 0.7.0
+        specifier: ^0.7.1
+        version: 0.7.1
       '@polotno/schema':
         specifier: ^0.16.0
         version: 0.16.0
@@ -1154,8 +1154,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1173,14 +1173,14 @@ importers:
   polotno-event-badges:
     dependencies:
       '@polotno/image-export':
-        specifier: ^0.8.0
-        version: 0.8.0
+        specifier: ^0.8.1
+        version: 0.8.1
       '@polotno/schema':
         specifier: ^0.16.0
         version: 0.16.0
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1207,8 +1207,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1232,8 +1232,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1260,8 +1260,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1285,8 +1285,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1307,8 +1307,8 @@ importers:
         specifier: ^0.4.2
         version: 0.4.2(@napi-rs/canvas@1.2.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1326,17 +1326,17 @@ importers:
   polotno-image-to-layers:
     dependencies:
       '@polotno/pdf-export':
-        specifier: ^0.24.0
-        version: 0.24.0
+        specifier: ^0.24.1
+        version: 0.24.1
       '@polotno/pptx-export':
-        specifier: ^0.20.0
-        version: 0.20.0
+        specifier: ^0.20.1
+        version: 0.20.1
       mobx-react-lite:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1366,14 +1366,14 @@ importers:
         specifier: ^0.17.0
         version: 0.17.0(@napi-rs/canvas@1.2.1)(linkedom@0.18.15)
       '@polotno/pdf-export':
-        specifier: ^0.24.0
-        version: 0.24.0
+        specifier: ^0.24.1
+        version: 0.24.1
       mobx-react-lite:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1397,8 +1397,8 @@ importers:
         specifier: ^5
         version: 5.3.1
       '@polotno/image-export':
-        specifier: ^0.8.0
-        version: 0.8.0
+        specifier: ^0.8.1
+        version: 0.8.1
       '@polotno/schema':
         specifier: ^0.16.0
         version: 0.16.0
@@ -1412,8 +1412,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1437,8 +1437,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1456,8 +1456,8 @@ importers:
   polotno-mobile:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1478,8 +1478,8 @@ importers:
         specifier: ^16.5.3
         version: 16.5.3(@babel/core@8.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1490,8 +1490,8 @@ importers:
   polotno-non-react-integration:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1512,8 +1512,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1531,8 +1531,8 @@ importers:
   polotno-overlay:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1553,8 +1553,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1575,8 +1575,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1594,8 +1594,8 @@ importers:
   polotno-page-numbers:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1616,8 +1616,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1635,11 +1635,11 @@ importers:
   polotno-pdf-import:
     dependencies:
       '@polotno/pdf-import':
-        specifier: 0.16.2
-        version: 0.16.2(@napi-rs/canvas@1.2.1)
+        specifier: 0.16.3
+        version: 0.16.3(@napi-rs/canvas@1.2.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1663,8 +1663,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1682,11 +1682,11 @@ importers:
   polotno-pptx-export:
     dependencies:
       '@polotno/pptx-export':
-        specifier: ^0.20.0
-        version: 0.20.0
+        specifier: ^0.20.1
+        version: 0.20.1
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1713,8 +1713,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1738,8 +1738,8 @@ importers:
         specifier: ^5
         version: 5.3.2
       '@polotno/pdf-export':
-        specifier: ^0.24.0
-        version: 0.24.0
+        specifier: ^0.24.1
+        version: 0.24.1
       '@polotno/schema':
         specifier: ^0.16.0
         version: 0.16.0
@@ -1750,8 +1750,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1775,8 +1775,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1800,8 +1800,8 @@ importers:
         specifier: ^5
         version: 5.3.1
       '@polotno/image-export':
-        specifier: ^0.8.0
-        version: 0.8.0
+        specifier: ^0.8.1
+        version: 0.8.1
       '@polotno/schema':
         specifier: ^0.16.0
         version: 0.16.0
@@ -1812,8 +1812,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1837,8 +1837,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1862,8 +1862,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1884,8 +1884,8 @@ importers:
         specifier: ^0.6.2
         version: 0.6.2(@napi-rs/canvas@1.2.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1906,8 +1906,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       qrcode:
         specifier: ^1.5.4
         version: 1.5.4
@@ -1937,8 +1937,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       qrcode:
         specifier: ^1.5.4
         version: 1.5.4
@@ -1959,8 +1959,8 @@ importers:
   polotno-remove-side-panel:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1981,8 +1981,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2003,8 +2003,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2022,8 +2022,8 @@ importers:
   polotno-rotate-page:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2041,8 +2041,8 @@ importers:
   polotno-rulers:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2063,8 +2063,8 @@ importers:
         specifier: 7.1.8
         version: 7.1.8
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2088,8 +2088,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2110,8 +2110,8 @@ importers:
   polotno-simple-t-shirt-demo:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2132,8 +2132,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2157,8 +2157,8 @@ importers:
   polotno-sticker-cut-contour:
     dependencies:
       '@polotno/pdf-export':
-        specifier: ^0.24.0
-        version: 0.24.0
+        specifier: ^0.24.1
+        version: 0.24.1
       mobx:
         specifier: 7.1.8
         version: 7.1.8
@@ -2166,8 +2166,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2188,8 +2188,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       quill:
         specifier: ^2.0.3
         version: 2.0.3
@@ -2213,8 +2213,8 @@ importers:
         specifier: ^0.5.2
         version: 0.5.2(@napi-rs/canvas@1.2.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2244,8 +2244,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2266,8 +2266,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2291,8 +2291,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2322,8 +2322,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2347,8 +2347,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2369,8 +2369,8 @@ importers:
         specifier: 7.1.8
         version: 7.1.8
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2394,8 +2394,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2416,8 +2416,8 @@ importers:
         specifier: ^1.94.0
         version: 1.94.0(@types/react@19.3.4)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2435,8 +2435,8 @@ importers:
   polotno-toolbar-actions:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2457,8 +2457,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2479,8 +2479,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2501,8 +2501,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2520,14 +2520,14 @@ importers:
   polotno-variables:
     dependencies:
       '@polotno/image-export':
-        specifier: ^0.8.0
-        version: 0.8.0
+        specifier: ^0.8.1
+        version: 0.8.1
       '@polotno/schema':
         specifier: ^0.16.0
         version: 0.16.0
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2545,14 +2545,14 @@ importers:
   polotno-vector-pdf-export:
     dependencies:
       '@polotno/pdf-export':
-        specifier: ^0.24.0
-        version: 0.24.0
+        specifier: ^0.24.1
+        version: 0.24.1
       mobx-react-lite:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2570,8 +2570,8 @@ importers:
   polotno-vertical-text-resize:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2589,11 +2589,11 @@ importers:
   polotno-video-export:
     dependencies:
       '@polotno/video-export':
-        specifier: 0.9.0
-        version: 0.9.0(@napi-rs/canvas@1.2.1)(polotno@4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2))
+        specifier: 0.9.1
+        version: 0.9.1(@napi-rs/canvas@1.2.1)(polotno@4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2))
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2611,8 +2611,8 @@ importers:
   polotno-vue:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2639,8 +2639,8 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(mobx@7.1.8)(react@19.3.1)
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -2658,8 +2658,8 @@ importers:
   polotno-workspace-layout:
     dependencies:
       polotno:
-        specifier: ^4.28.0
-        version: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+        specifier: ^4.28.1
+        version: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -4081,8 +4081,8 @@ packages:
   '@polotno/core@0.30.0':
     resolution: {integrity: sha512-o5uWhpGCkd45E6EQbxK8D1rklDFrptpq+1/YtqDrkl0Yv1MBCGkxT6wi6bfFAuBn8W7djAEd2XPIirmjkPmWIw==}
 
-  '@polotno/email-export@0.7.0':
-    resolution: {integrity: sha512-7D7IaX6AKYwbFUUB+pf/1tg7yjJGvFg6LogjDFDxTRPImmHzYQQyPJ+XniD2o+lZgTolUW++mGhdLBnH6wqMUA==}
+  '@polotno/email-export@0.7.1':
+    resolution: {integrity: sha512-ZHC6yGL3+nTzhSb+1SUyYDZnIJu6nD22U7D8lUhldbcESRPDW3g1OzpobYi9wxyufbS3S5s8F816z3O70Gf0og==}
     engines: {node: '>=22.13.0'}
 
   '@polotno/html-export@0.17.0':
@@ -4100,20 +4100,20 @@ packages:
     resolution: {integrity: sha512-auXEX/pCf5YcwPa3IReNHzmsLfwCXVMVG64ZH/I/Q4Z3MUoW203ON7NaTEg98PW02kACPS/AU9QIOx9f9pgv5Q==}
     engines: {node: '>=22.13.0'}
 
-  '@polotno/image-export@0.8.0':
-    resolution: {integrity: sha512-lJiTA0rMtwt/xQlEK8O3Ek71mjtc50QYyq4Xl1j69ZF8A/t0Sw8YL4+nBPI0w4H8j5aihp8JjWSDcB164ZjX6A==}
+  '@polotno/image-export@0.8.1':
+    resolution: {integrity: sha512-UowiPRQ23aXHuRLHbF8ZhlJvsQIm8Ardr6WOyttl2XI2fJ/ynHQWD2KprlvD4a9Y6cfn5VttXAGJqcta1ijbCw==}
     engines: {node: '>=22.13.0'}
 
-  '@polotno/pdf-export@0.24.0':
-    resolution: {integrity: sha512-fUrgBbvqlXkqLLdGAWfR/RuEhJl/ji+3T9jQD+UKwb+zSd17AffWJIqRytHBE1mFzVdw8dUFAKZFQ5rzTN3TTg==}
+  '@polotno/pdf-export@0.24.1':
+    resolution: {integrity: sha512-uPhfWZCf07oHPItyn6+lUQnqQdxeNZuAaVzJoURYsK1berQnW+I2ifF67zJ5uyxiEp0rh1TWFxIYBmsjtKrA1w==}
     engines: {node: '>=22.13.0'}
 
-  '@polotno/pdf-import@0.16.2':
-    resolution: {integrity: sha512-Se4NrhEkaUBWisBsYZ+Bnkue8ZjcETtZLRxNquqwnL4RWrY9UUcHULcT5bB6QnDZMEDtiSh0QrcaOgW4g7tzHg==}
+  '@polotno/pdf-import@0.16.3':
+    resolution: {integrity: sha512-IubUaMjKX2hyfrhMMiOGVt6QC8PCylNXsbCH9M9woGZJbK9L6LWLN9A1fqTX5Xiv+x2d1WRNyKmE6lPA2sPMNw==}
     engines: {node: '>=22.13.0'}
 
-  '@polotno/pptx-export@0.20.0':
-    resolution: {integrity: sha512-y0jYe5jlqTamuriNKtJOH3vqNk+zT/DuokdJ4KYY32lXKNHmdvSb8y75WYariQ1O1pFaRo6jmkvoowAmlnr4NQ==}
+  '@polotno/pptx-export@0.20.1':
+    resolution: {integrity: sha512-EDDHDySYLySH2gHq29V0Hqf077s+5gWMx6cSj1BDvi5M5e+mJVdpZkp/S5kv+c/iDJzHetb5qsVyijeUIPkFvw==}
     engines: {node: '>=22.13.0'}
 
   '@polotno/psd-import@0.6.2':
@@ -4136,8 +4136,8 @@ packages:
   '@polotno/svg-import@0.5.2':
     resolution: {integrity: sha512-6Ecb3kQSrqa0VOwL35ddwoLeTOnmOyE4myFBr3+uY5/ctKCkS7vF81WiQsTZmwpQMLRBEf3n+iT7dFlpXxrm2g==}
 
-  '@polotno/video-export@0.9.0':
-    resolution: {integrity: sha512-KoepzW4POl0Azu8KbmzmzUS5L4ZZb1KW1d0thgN/VAh1ff5s1YxPeltMIjuCNp5fym6flCK+6dRGSiXDbZGviw==}
+  '@polotno/video-export@0.9.1':
+    resolution: {integrity: sha512-IAGRvGcf+8+PIJPuWB6NPUMZubKbZUt7+DriUdsLlSkFN0ZQm4FspDTrj2qrYQqeznO05hen9D+6lkQtcccVhg==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       polotno: ^4.21.0
@@ -5471,8 +5471,8 @@ packages:
     resolution: {integrity: sha512-40QW5YalBNfQo5yRYmiw7Yz6TKKVr3h6970B2YE+3fQpsWcrbj1PzJgxeJ19DRQjhMbKPIuMY8rFaXc8moolVw==}
     engines: {node: '>=10.13.0'}
 
-  polotno@4.28.0:
-    resolution: {integrity: sha512-+8zw9ohkiIlM7FoldNwYxSyiH24+Sg9Of+dxWy3z/cAOMlVb+p1RXAOealrLZeVON+u+/NXiLbImSEVzxcNfhA==}
+  polotno@4.28.1:
+    resolution: {integrity: sha512-oiyzdNz5pawwN3C69pNhI1VsIYUCj2nztOQQjbA6CsTaQ86Ds+cJqAl2uDgOsJREhD2MjxbupjDi4G1fdpA/PQ==}
     peerDependencies:
       '@blueprintjs/core': ^6.x
       '@blueprintjs/icons': ^6.x
@@ -7193,11 +7193,11 @@ snapshots:
       - canvas
       - skia-canvas
 
-  '@polotno/email-export@0.7.0':
+  '@polotno/email-export@0.7.1':
     dependencies:
       '@napi-rs/canvas': 1.2.1
       '@polotno/core': 0.30.0(@napi-rs/canvas@1.2.1)
-      '@polotno/image-export': 0.8.0
+      '@polotno/image-export': 0.8.1
       '@polotno/schema': 0.16.0
       linkedom: 0.18.15
     transitivePeerDependencies:
@@ -7226,7 +7226,7 @@ snapshots:
       - canvas
       - skia-canvas
 
-  '@polotno/image-export@0.8.0':
+  '@polotno/image-export@0.8.1':
     dependencies:
       '@napi-rs/canvas': 1.2.1
       '@polotno/core': 0.30.0(@napi-rs/canvas@1.2.1)
@@ -7238,7 +7238,7 @@ snapshots:
       - canvas
       - skia-canvas
 
-  '@polotno/pdf-export@0.24.0':
+  '@polotno/pdf-export@0.24.1':
     dependencies:
       '@napi-rs/canvas': 1.2.1
       '@polotno/core': 0.30.0(@napi-rs/canvas@1.2.1)
@@ -7252,7 +7252,7 @@ snapshots:
       - canvas
       - skia-canvas
 
-  '@polotno/pdf-import@0.16.2(@napi-rs/canvas@1.2.1)':
+  '@polotno/pdf-import@0.16.3(@napi-rs/canvas@1.2.1)':
     dependencies:
       '@polotno/core': 0.30.0(@napi-rs/canvas@1.2.1)
       '@polotno/schema': 0.16.0
@@ -7261,11 +7261,11 @@ snapshots:
       - canvas
       - skia-canvas
 
-  '@polotno/pptx-export@0.20.0':
+  '@polotno/pptx-export@0.20.1':
     dependencies:
       '@napi-rs/canvas': 1.2.1
       '@polotno/core': 0.30.0(@napi-rs/canvas@1.2.1)
-      '@polotno/image-export': 0.8.0
+      '@polotno/image-export': 0.8.1
       '@polotno/schema': 0.16.0
       jszip: 3.10.2
       konva: 10.14.0(@napi-rs/canvas@1.2.1)
@@ -7311,17 +7311,17 @@ snapshots:
       - canvas
       - skia-canvas
 
-  '@polotno/video-export@0.9.0(@napi-rs/canvas@1.2.1)(polotno@4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2))':
+  '@polotno/video-export@0.9.1(@napi-rs/canvas@1.2.1)(polotno@4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2))':
     dependencies:
       '@lottiefiles/dotlottie-web': 0.84.0
       '@polotno/core': 0.30.0(@napi-rs/canvas@1.2.1)
-      '@polotno/image-export': 0.8.0
+      '@polotno/image-export': 0.8.1
       '@polotno/schema': 0.16.0
       gifuct-js: 2.1.2
       konva: 10.14.0(@napi-rs/canvas@1.2.1)
       mediabunny: 1.66.8
     optionalDependencies:
-      polotno: 4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
+      polotno: 4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2)
     transitivePeerDependencies:
       - '@napi-rs/canvas'
       - canvas
@@ -8402,7 +8402,7 @@ snapshots:
 
   pngjs@5.0.0: {}
 
-  polotno@4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3):
+  polotno@4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3):
     dependencies:
       '@base-ui/react': 1.10.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@lottiefiles/dotlottie-web': 0.84.0
@@ -8446,7 +8446,7 @@ snapshots:
       - skia-canvas
       - typescript
 
-  polotno@4.28.0(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2):
+  polotno@4.28.1(@napi-rs/canvas@1.2.1)(@types/react@19.3.4)(@types/sortablejs@1.15.9)(linkedom@0.18.15)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@7.1.2):
     dependencies:
       '@base-ui/react': 1.10.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@lottiefiles/dotlottie-web': 0.84.0

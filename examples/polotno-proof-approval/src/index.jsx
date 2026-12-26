@@ -19,7 +19,7 @@ import { ProofPanel } from './proof-panel.jsx';
 const SECTIONS = DEFAULT_SECTIONS.filter((s) => ['text', 'photos', 'elements', 'upload', 'background', 'layers'].includes(s.name));
 
 const store = createStore({
-  key: 'HyhTCjrrUThWw9E7dO_y', // you can create it here: https://polotno.com/login
+  key: 'HyhTCjrrUThWw9E7dO_y', // you can create it here: https://polotno.com/sdk/sign-up
   showCredit: true,
 });
 setGoogleFonts(['Roboto', 'Playfair Display']);

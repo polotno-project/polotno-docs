@@ -17,7 +17,7 @@ import { CutPanel, startCutLine } from './cut-panel.jsx';
 const SECTIONS = DEFAULT_SECTIONS.filter((s) => ['upload', 'text', 'photos', 'elements', 'layers'].includes(s.name));
 
 const store = createStore({
-  key: 'HyhTCjrrUThWw9E7dO_y', // you can create it here: https://polotno.com/login
+  key: 'HyhTCjrrUThWw9E7dO_y', // you can create it here: https://polotno.com/sdk/sign-up
   showCredit: true,
 });
 setGoogleFonts(['Roboto', 'Rubik Mono One']);

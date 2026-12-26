@@ -5,7 +5,7 @@ import { jsonToHTML } from '@polotno/html-export';
 
 // this is a demo key just for that project
 // (!) please don't use it in your projects
-// to create your own API key please go here: https://polotno.com/login
+// to create your own API key please go here: https://polotno.com/sdk/sign-up
 const KEY = 'nFA5H9elEytDyPyvKL7T';
 
 const download = (blob, fileName) => {

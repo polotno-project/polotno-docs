@@ -3,7 +3,7 @@
 From the examples workspace, run `pnpm install` and then
 `pnpm --filter @polotno-docs/polotno-print-shop dev`. For a standalone copy,
 run `pnpm install` and `pnpm dev` in the example folder. Set `VITE_POLOTNO_KEY`
-in this folder's `.env.local` to a [browser key](https://polotno.com/login)
+in this folder's `.env.local` to a [browser key](https://polotno.com/sdk/sign-up)
 that covers your origin. The fallback belongs to polotno.com. Other origins
 can show Polotno branding.
 

@@ -17,7 +17,7 @@ import { demoTemplate } from './template';
 
 // Create store instance
 const store = createStore({
-  key: 'nFA5H9elEytDyPyvKL7T', // you can create it here: https://polotno.com/login
+  key: 'nFA5H9elEytDyPyvKL7T', // you can create it here: https://polotno.com/sdk/sign-up
   // you can hide back-link on a paid license
   // but it will be good if you can keep it for Polotno project support
   showCredit: true,

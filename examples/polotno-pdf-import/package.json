@@ -4,8 +4,8 @@
   "description": "Demo of PDF import into Polotno editor",
   "keywords": [],
   "dependencies": {
-    "@polotno/pdf-import": "0.16.2",
-    "polotno": "^4.28.0",
+    "@polotno/pdf-import": "0.16.3",
+    "polotno": "^4.28.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

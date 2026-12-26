@@ -28,11 +28,11 @@
   "dependencies": {
     "@fontsource/anton": "^5",
     "@fontsource/ibm-plex-mono": "^5",
-    "@polotno/pdf-export": "^0.24.0",
+    "@polotno/pdf-export": "^0.24.1",
     "@polotno/schema": "^0.16.0",
     "lucide-react": "^1.94.0",
     "mobx-react-lite": "^5.1.4",
-    "polotno": "^4.28.0",
+    "polotno": "^4.28.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

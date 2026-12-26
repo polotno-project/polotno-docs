@@ -31,7 +31,7 @@ import iccUrl from './ISOcoated_v2_eci.icc?url';
 setRichTextEnabled(true);
 
 // demo key – please use your own in production projects
-// https://polotno.com/login
+// https://polotno.com/sdk/sign-up
 const KEY = 'nFA5H9elEytDyPyvKL7T';
 
 // create store

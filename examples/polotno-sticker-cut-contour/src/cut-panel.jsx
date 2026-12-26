@@ -9,7 +9,7 @@ import { svgDataUrl } from './artwork.js';
 
 // this is a demo key just for that project
 // (!) please don't use it in your projects
-// to create your own API key please go here: https://polotno.com/login
+// to create your own API key please go here: https://polotno.com/sdk/sign-up
 const KEY = 'HyhTCjrrUThWw9E7dO_y';
 
 // The cut line is an ordinary SVG element in a colour no artwork uses. At
